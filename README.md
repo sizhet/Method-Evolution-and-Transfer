@@ -333,4 +333,11 @@ Contributions, independent replications, critiques, and negative results are wel
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Research position:** MET is an invitation to test whether methods can become durable, inspectable units of learning and relay. Its success must be demonstrated by *transfer, validation, and cumulative improvement*—not by the elegance of its diagrams or the number of method descriptions collected.
