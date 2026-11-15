@@ -432,7 +432,7 @@ This hypothesis is unverified.
 
 ### 15.2 Task families
 
-**Family A — controlled transfer:** Uniformly loaded, constant-$EI$, simply supported to cantilever. This checks basic correctness and traceability, but is too familiar to establish a strong learning advantage.
+**Family A — controlled transfer:** Uniformly loaded, constant-\(EI\), simply supported to cantilever. This checks basic correctness and traceability, but is too familiar to establish a strong learning advantage.
 
 **Family B — support variants:** Fixed–fixed, propped cantilever, mixed support conditions, and prescribed displacement/rotation cases where mathematically well-posed.
 
