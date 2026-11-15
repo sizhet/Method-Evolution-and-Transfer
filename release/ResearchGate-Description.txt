@@ -1,0 +1,12 @@
+Method Evolution and Transfer (MET): A Specification-First Research Framework for Explicit Method Learning, Transfer, and Relay (v0.1.0)
+
+Authors: Sizhe Tan & GPT-Obot
+
+Method Evolution and Transfer (MET) is an exploratory Structural Intelligence research framework investigating how reusable methods can be represented, localized, adapted, validated, retained, and relayed across tasks and agents. Rather than treating parameter learning and method learning as mutually exclusive, MET proposes explicit Method Transfer Units (MTUs), Method Transfer Residuals (MTRs), structural method localization, directional method transfer, and an evidence-governed Method Learning Loop. Its research program examines three levels of capability: compositional method reuse, exploratory and directional method learning, and bounded autonomous method evolution. The v0.1.0 release provides eight research papers, six specifications, five illustrative cases, six extensions, ten architectural figures, and a validation roadmap with testable hypotheses, strong baselines, ablations, and claims-and-evidence governance. Application cases include AI coding, robot recovery, chess strategy, structural engineering boundary conditions, and scheduling. MET emphasizes specification-first design, conformance before runtime, independent validation, negative-transfer reporting, explicit unresolved questions, and collective learning through auditable relay. This initial release is a research framework and experimental blueprint, not evidence of demonstrated superiority over existing learning, retrieval, planning, or agent systems. Its proposed benefits—including durable improvement in future method acquisition and transfer—remain hypotheses requiring controlled empirical evaluation.
+
+Keywords: Method Learning; Structural Intelligence; Transfer Learning; Meta-Learning; Method Transfer Units; Method Transfer Residual; Structural Localization; Directional Method Transfer; Collective Learning; AI Agents; Autonomous Method Evolution.
+
+Version: v0.1.0
+License: Apache-2.0
+Repository URL: To be added after repository publication.
+DOI: To be added after Zenodo registration.
