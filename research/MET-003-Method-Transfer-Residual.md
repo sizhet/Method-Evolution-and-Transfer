@@ -42,11 +42,11 @@ The claim is deliberately limited: explicit residual representation **may** impr
 
 ### 2.1 Transfer episode
 
-A **transfer episode** is a versioned attempt to apply or adapt a source method \(M_s\) to a target task \(T_t\), under context \(C\), assumptions \(A\), and an evidence budget \(B\):
+A **transfer episode** is a versioned attempt to apply or adapt a source method $M_s$ to a target task $T_t$, under context $C$, assumptions $A$, and an evidence budget $B$:
 
-\[
+$$
 \tau=(M_s,T_t,C,A,B).
-\]
+$$
 
 The source may be a single MTU, a composition of MTUs, or a candidate method extracted from an LLM, a program trace, a demonstration, or an external relay artifact.
 
@@ -54,18 +54,18 @@ The source may be a single MTU, a composition of MTUs, or a candidate method ext
 
 We propose the typed residual object
 
-\[
+$$
 \mathcal R(\tau)=\bigl(R_A,R_T,R_V;\,U,\Pi,H\bigr),
-\]
+$$
 
 where:
 
-- \(R_A\): **Applicability Residual** — mismatch or uncertainty about the source method's preconditions and target context;
-- \(R_T\): **Transformation Residual** — changes needed in the method, its implementation, its composition, or its interfaces;
-- \(R_V\): **Validation Residual** — evidence still required to justify the target-specific claims;
-- \(U\): uncertainty annotations, including unknown or unobservable factors;
-- \(\Pi\): provenance, assumptions, dependencies, and versioned references;
-- \(H\): a history of attempted resolutions, outcomes, and revisions.
+- $R_A$: **Applicability Residual** — mismatch or uncertainty about the source method's preconditions and target context;
+- $R_T$: **Transformation Residual** — changes needed in the method, its implementation, its composition, or its interfaces;
+- $R_V$: **Validation Residual** — evidence still required to justify the target-specific claims;
+- $U$: uncertainty annotations, including unknown or unobservable factors;
+- $\Pi$: provenance, assumptions, dependencies, and versioned references;
+- $H$: a history of attempted resolutions, outcomes, and revisions.
 
 This is a **conceptual schema**, not a claim that every transfer can be represented exactly by a finite tuple.
 
@@ -87,10 +87,10 @@ An MTU has an applicability envelope: relevant input types, environment assumpti
 
 A useful conceptual decomposition is
 
-\[
+$$
 R_A=\{r_{\mathrm{type}},r_{\mathrm{state}},r_{\mathrm{constraint}},
  r_{\mathrm{environment}},r_{\mathrm{goal}},r_{\mathrm{interaction}}\}.
-\]
+$$
 
 These fields need not be numeric. They can contain predicates, symbolic incompatibilities, confidence intervals, or unresolved questions.
 
@@ -118,11 +118,11 @@ A method can be applicable to some sub-slices and inapplicable to others. MET sh
 
 Even if a source method is relevant, the target may require adaptation. The Transformation Residual captures a candidate edit or a set of unresolved edit requirements.
 
-\[
+$$
 R_T=\{\delta_{\mathrm{interface}},\delta_{\mathrm{control}},
 \delta_{\mathrm{structure}},\delta_{\mathrm{policy}},
 \delta_{\mathrm{composition}},\delta_{\mathrm{objective}}\}.
-\]
+$$
 
 Examples include:
 
@@ -135,11 +135,11 @@ Examples include:
 
 ### 4.1 Transformation plans are hypotheses
 
-A proposed edit \(\delta\) is not automatically a valid transfer. The adapted method
+A proposed edit $\delta$ is not automatically a valid transfer. The adapted method
 
-\[
-M_t=\operatorname{Adapt}(M_s,\delta)
-\]
+$$
+M_t=\mathrm{Adapt}(M_s,\delta)
+$$
 
 is a **candidate** until target-specific checks establish the relevant claims. In many domains, multiple competing edits should be maintained rather than prematurely selecting one.
 
@@ -186,7 +186,7 @@ LLMs may draft test cases and critique adaptations, but an LLM's agreement with 
 
 ## 6. Residuals Are Structured, Contextual, and Often Non-Scalar
 
-A tempting simplification is to define a single transfer distance \(d(M_s,T_t)\). Such a score can help rank candidates, but it cannot replace the residual record.
+A tempting simplification is to define a single transfer distance $d(M_s,T_t)$. Such a score can help rank candidates, but it cannot replace the residual record.
 
 Consider two adaptations:
 
@@ -195,13 +195,13 @@ Consider two adaptations:
 
 No context-free scalar is guaranteed to rank them correctly. We therefore recommend a **typed residual vector plus task-specific decision policy**.
 
-For a candidate adaptation \(\delta\), an illustrative decision rule is
+For a candidate adaptation $\delta$, an illustrative decision rule is
 
-\[
+$$
 J(\delta\mid\tau)=\mathbb E[U(M_t,T_t)]
--\lambda C(\delta)-\mu\operatorname{Risk}(\delta)
--\nu\operatorname{Uncertainty}(\delta),
-\]
+-\lambda C(\delta)-\mu\mathrm{Risk}(\delta)
+-\nu\mathrm{Uncertainty}(\delta),
+$$
 
 subject to hard constraints and an evidence budget. The equation is a design scaffold; the quantities, calibration, and optimization procedure must be specified per experiment.
 
@@ -234,9 +234,9 @@ A candidate pipeline is:
 
 1. Normalize the target's goal, observable state, and constraints.
 2. Retrieve plausible source MTUs by semantic and structural cues.
-3. Compare entry conditions and invariants to produce \(R_A\).
-4. Identify mismatched interfaces, transitions, and composition to produce \(R_T\).
-5. Generate explicit proof and test obligations to produce \(R_V\).
+3. Compare entry conditions and invariants to produce $R_A$.
+4. Identify mismatched interfaces, transitions, and composition to produce $R_T$.
+5. Generate explicit proof and test obligations to produce $R_V$.
 6. Rank candidate transfer plans using cost, uncertainty, and potential value.
 7. Preserve unaddressed residuals as explicit leftovers.
 
@@ -244,12 +244,12 @@ The pipeline must support **abstention** when retrieval confidence is insufficie
 
 ## 8. Residual-Driven Method Evolution with CDE
 
-CDE provides a candidate mechanism for searching over method changes under evolving states and constraints. Let \(M_t\) denote the current method hypothesis, \(P_t\) its constraints, and \(E_t\) accumulated evidence:
+CDE provides a candidate mechanism for searching over method changes under evolving states and constraints. Let $M_t$ denote the current method hypothesis, $P_t$ its constraints, and $E_t$ accumulated evidence:
 
-\[
+$$
 (M_t,P_t,E_t)\xrightarrow{\delta_t}
 (M_{t+1},P_{t+1},E_{t+1}).
-\]
+$$
 
 The transition may modify the method, the admissible search space, or the learned interpretation of the task. This is broader than tuning a fixed parameter vector, though a CDE implementation may itself use parameterized models.
 
@@ -284,10 +284,10 @@ A robot falling after one action does not prove that the action is globally impo
 
 We propose the record
 
-\[
+$$
 N=(\text{candidate},\text{context},\text{assumptions},
 \text{failure evidence},\text{scope},\text{reopen conditions}).
-\]
+$$
 
 A **No Branch** label should mean one of the following, never an unspecified universal prohibition:
 
@@ -319,16 +319,16 @@ Robot learning illustrates why failure states require care. A fall may leave the
 
 When the exact target method is unknown, MET can use previously successful **structural patterns** as directional evidence. In chess, these may include piece coordination, king safety, or control of key squares; in robotics, stable support and recoverable posture; in software, robust cancellation and idempotency contracts.
 
-Let \(P_i\) denote a candidate success pattern, \(S\) the current task state, and \(a\) an action or method modification. A directional residual measures a **structured discrepancy** between the current state and the desired pattern. It is not necessarily a metric and need not decrease on every step.
+Let $P_i$ denote a candidate success pattern, $S$ the current task state, and $a$ an action or method modification. A directional residual measures a **structured discrepancy** between the current state and the desired pattern. It is not necessarily a metric and need not decrease on every step.
 
 An illustrative scoring form is
 
-\[
+$$
 Q(S,a,P_i)=\widehat V(S')-\alpha\widehat R(S',P_i)
 +\beta\widehat F(S')-\gamma\widehat C(a),
-\]
+$$
 
-where \(S'\) is a predicted successor, \(\widehat V\) estimated utility, \(\widehat R\) structural residual, \(\widehat F\) future flexibility, and \(\widehat C\) cost or risk. For adversarial games, \(S'\) and the value estimate must account for opponent responses.
+where $S'$ is a predicted successor, $\widehat V$ estimated utility, $\widehat R$ structural residual, $\widehat F$ future flexibility, and $\widehat C$ cost or risk. For adversarial games, $S'$ and the value estimate must account for opponent responses.
 
 **Crucial limitation:** a good strategy may temporarily increase distance from a successful pattern to achieve a better eventual outcome. Directional transfer therefore requires lookahead, alternative attractors, and an ability to abandon a misleading pattern. It is not greedy nearest-neighbor matching.
 

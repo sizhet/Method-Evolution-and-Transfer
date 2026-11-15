@@ -246,9 +246,9 @@ A transferable method has acquisition, extraction, validation, storage, retrieva
 
 A useful exploratory accounting identity is:
 
-\[
+$$
 C_{\mathrm{lifecycle}} = C_{\mathrm{extract}} + C_{\mathrm{validate}} + C_{\mathrm{store}} + \sum_{i=1}^{N}(C_{\mathrm{retrieve},i} + C_{\mathrm{adapt},i} + C_{\mathrm{execute},i} + C_{\mathrm{revalidate},i}) + C_{\mathrm{maintain}}.
-\]
+$$
 
 Compare this against the cost and quality of strong alternatives over the *same* task sequence. Method assets that are expensive to curate and rarely reused may not be worthwhile. Explicit method learning should be allowed to lose when latent model competence already suffices.
 
@@ -317,7 +317,7 @@ Method confidence should be conditional on assumptions, task family, validator q
 
 ### 18.5. How do constraints and methods co-evolve?
 
-In CDE terms, both the state and constraint system may change: \((P_t,S_t)\to(P_{t+1},S_{t+1})\). What prevents circular justification when the system proposes a method and relaxes the criteria used to validate it? Independent invariants and explicit authorization are necessary starting points.
+In CDE terms, both the state and constraint system may change: $(P_t,S_t)\to(P_{t+1},S_{t+1})$. What prevents circular justification when the system proposes a method and relaxes the criteria used to validate it? Independent invariants and explicit authorization are necessary starting points.
 
 ### 18.6. Can strategy learning be composed safely?
 

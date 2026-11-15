@@ -47,7 +47,7 @@ This is narrower, more falsifiable, and more tractable than claiming to extract 
 
 An **Implicit Method Prior** is a *behavioral and operational* label for an LLM's tendency to propose potentially useful transformations, decompositions, strategies, or solutions in response to a task. It is a modeling abstraction, not an identified neural submodule.
 
-Given task description \(x\), context \(c\), and model parameters \(\theta\), the LLM produces a candidate \(y\) sampled or selected from \(p_\theta(y\mid x,c)\). The candidate may contain a method hypothesis \(\hat M\). Its usefulness must be assessed outside this distribution.
+Given task description $x$, context $c$, and model parameters $\theta$, the LLM produces a candidate $y$ sampled or selected from $p_\theta(y\mid x,c)$. The candidate may contain a method hypothesis $\hat M$. Its usefulness must be assessed outside this distribution.
 
 ### 2.2 Four distinct objects
 
@@ -156,11 +156,11 @@ MET should preserve a direct-solve path. If localization is slow, evidence is we
 
 A useful conceptual record is
 
-\[
+$$
 M=(G,S,P,T,O,I,R,\Delta,E,V),
-\]
+$$
 
-where \(G\) is goal, \(S\) state/interface, \(P\) preconditions, \(T\) transformation or policy, \(O\) outcome contract, \(I\) invariants, \(R\) relations, \(\Delta\) residuals, \(E\) evidence, and \(V\) version/provenance metadata. These are proposed semantic fields; `SPEC-001` will determine any normative serialization.
+where $G$ is goal, $S$ state/interface, $P$ preconditions, $T$ transformation or policy, $O$ outcome contract, $I$ invariants, $R$ relations, $\Delta$ residuals, $E$ evidence, and $V$ version/provenance metadata. These are proposed semantic fields; `SPEC-001` will determine any normative serialization.
 
 A minimal candidate extracted from an LLM coding session might be:
 
@@ -243,11 +243,11 @@ Structural Method Localization (MET-004) should treat LLM output as *candidate e
 
 A localization proposal may include:
 
-\[
+$$
 L=(M,\phi,\rho,\eta,\nu),
-\]
+$$
 
-where \(M\) is candidate MTU, \(\phi\) source–target mapping, \(\rho\) residual diagnosis, \(\eta\) supporting evidence and uncertainty, and \(\nu\) proposed validation plan.
+where $M$ is candidate MTU, $\phi$ source–target mapping, $\rho$ residual diagnosis, $\eta$ supporting evidence and uncertainty, and $\nu$ proposed validation plan.
 
 The LLM can propose mappings between vocabulary and functional roles; UTN can normalize those roles; MRG can expose dependency and substitution relations; Calling Graphs can bound affected execution paths; Differential Trees can isolate structural changes. **None of these alone establishes behavioral equivalence.**
 
@@ -267,12 +267,12 @@ Constrained Delta Evolution (CDE) can treat LLM suggestions as proposed state/me
 
 A simplified loop is:
 
-\[
+$$
 (M_t,C_t)\xrightarrow{\text{LLM proposal }\delta_t}
 (\widehat M_{t+1},\widehat C_{t+1})
 \xrightarrow{\text{independent check}}
 (M_{t+1},C_{t+1})\text{ or reject}.
-\]
+$$
 
 The final arrow is conditional: an invalid candidate is not promoted. CDE's no-path-reuse, branch-pruning, and termination concerns should be specified for any bounded search implementation. An LLM may generate alternatives, but it must not be permitted to silently rewrite hard constraints to make a candidate appear successful.
 
@@ -286,13 +286,13 @@ Use an LLM-generated adapter for a narrowly changed interface, then test it. Onl
 
 Directional Method Transfer (DMT) studies how success patterns guide exploration when exact prior solutions are unavailable. An LLM may propose a *method attractor*: a target family of desirable states or method properties, not necessarily a literal historical state or a dynamical-system attractor.
 
-For a current state \(s\), action \(a\), and target pattern \(P\), a candidate score can combine predicted utility, structural residual, reachability, uncertainty, and cost:
+For a current state $s$, action $a$, and target pattern $P$, a candidate score can combine predicted utility, structural residual, reachability, uncertainty, and cost:
 
-\[
+$$
 Q(s,a,P)=\widehat U(s,a)-\lambda_R\widehat R(s',P)
 +\lambda_F\widehat F(s')-\lambda_C\widehat C(a)
 -\lambda_U\widehat{\mathrm{Uncertainty}}.
-\]
+$$
 
 This is an illustrative heuristic, **not a validated universal scoring law**. Chess requires opponent-aware lookahead; robotics requires dynamics and safety checks. The system must allow moves that temporarily increase distance to a success pattern. LLM suggestions can diversify candidate directions, but empirical evaluation determines whether they improve search beyond strong heuristic and learned-value baselines.
 

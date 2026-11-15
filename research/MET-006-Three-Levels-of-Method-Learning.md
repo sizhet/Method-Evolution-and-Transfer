@@ -39,9 +39,9 @@ This distinction prevents a method registry from being mistaken for a learning s
 
 A provisional MTU is represented as
 
-\[
+$$
 M = (G,S,P,T,O,I,R,\Delta,E,V),
-\]
+$$
 
 where:
 
@@ -60,13 +60,13 @@ This is a research-level semantic model. Normative schemas and field constraints
 
 ### 2.2 Residuals and evidence
 
-For source method \(M_s\) and target task \(X_t\), a transfer proposal should record at least three distinct residuals:
+For source method $M_s$ and target task $X_t$, a transfer proposal should record at least three distinct residuals:
 
-\[
+$$
 \Delta_{s\to t}=(\Delta_A,\Delta_T,\Delta_V),
-\]
+$$
 
-where \(\Delta_A\) denotes applicability gaps, \(\Delta_T\) required transformations, and \(\Delta_V\) validation gaps. These are structured descriptions or sets of obligations, not necessarily scalar distances. Unknown, failed, and proven-impossible conditions must not be conflated.
+where $\Delta_A$ denotes applicability gaps, $\Delta_T$ required transformations, and $\Delta_V$ validation gaps. These are structured descriptions or sets of obligations, not necessarily scalar distances. Unknown, failed, and proven-impossible conditions must not be conflated.
 
 ### 2.3 The shared loop
 
@@ -121,14 +121,14 @@ The distinguishing feature is not a larger search space alone. It is the need to
 
 When the exact solution is unfamiliar, verified success patterns can provide directional evidence. A chess player facing a previously unseen position may pursue structural advantages—king safety, piece coordination, favorable endgame transitions—without reproducing a memorized board state. A robot may aim for a recoverable support configuration rather than directly matching an upright posture.
 
-Let \(\mathcal{P}\) be a library of candidate success patterns. A proposed action or method transformation \(a\) can be evaluated by a task-specific score such as
+Let $\mathcal{P}$ be a library of candidate success patterns. A proposed action or method transformation $a$ can be evaluated by a task-specific score such as
 
-\[
+$$
 Q(s,a,p)=\widehat{V}(s')-\lambda_R\widehat{R}(s',p)
 +\lambda_F\widehat{F}(s')-\lambda_C\widehat{C}(a),
-\]
+$$
 
-where \(s'\) is the predicted successor state, \(p\in\mathcal{P}\), and the terms estimate task value, structural residual, future feasibility, and risk/cost. This is an illustrative heuristic, **not** a universal optimality result. In adversarial settings, opponent responses and deeper lookahead must be modeled. Progress may require temporarily increasing distance from a favored pattern.
+where $s'$ is the predicted successor state, $p\in\mathcal{P}$, and the terms estimate task value, structural residual, future feasibility, and risk/cost. This is an illustrative heuristic, **not** a universal optimality result. In adversarial settings, opponent responses and deeper lookahead must be modeled. Progress may require temporarily increasing distance from a favored pattern.
 
 ### 4.3 Exploration from failure
 

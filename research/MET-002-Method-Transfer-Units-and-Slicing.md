@@ -47,30 +47,30 @@ An MTU may reference executable code, a learned controller, a planning rule, a p
 
 ### 1.2 Method versus instance
 
-A particular robot rising from the floor at time \(t\) is an execution instance. A parameterized recovery skill applicable to a defined family of initial poses is a candidate method. A general instruction such as “establish stable support before lifting the center of mass” is a higher-level method hypothesis. These objects differ in scope and evidentiary burden; they should not be conflated.
+A particular robot rising from the floor at time $t$ is an execution instance. A parameterized recovery skill applicable to a defined family of initial poses is a candidate method. A general instruction such as “establish stable support before lifting the center of mass” is a higher-level method hypothesis. These objects differ in scope and evidentiary burden; they should not be conflated.
 
 ## 2. MTU as a Typed Intermediate Representation
 
 We propose the conceptual form
 
-\[
+$$
 M = (G,S,P,T,O,I,R,\Delta,E,V),
-\]
+$$
 
 where:
 
 | Symbol | Field | Meaning |
 |---|---|---|
-| \(G\) | Goal | Intended task effect or target condition |
-| \(S\) | State interface | Relevant observations, state abstractions, and input/output types |
-| \(P\) | Preconditions | Applicability assumptions and required capabilities |
-| \(T\) | Transformation | Code, policy, operator, plan, or method-generation rule |
-| \(O\) | Outcome contract | Expected postconditions, termination, and failure signals |
-| \(I\) | Invariants | Safety, semantics, conservation laws, or other preserved properties |
-| \(R\) | Relations | Calls, composes, refines, substitutes, depends on, transfers from/to |
-| \(\Delta\) | Residual | Known or hypothesized applicability, adaptation, and validation gaps |
-| \(E\) | Evidence | Tests, traces, measurements, counterexamples, and provenance |
-| \(V\) | Version and governance | Identity, revision, confidence policy, and lifecycle status |
+| $G$ | Goal | Intended task effect or target condition |
+| $S$ | State interface | Relevant observations, state abstractions, and input/output types |
+| $P$ | Preconditions | Applicability assumptions and required capabilities |
+| $T$ | Transformation | Code, policy, operator, plan, or method-generation rule |
+| $O$ | Outcome contract | Expected postconditions, termination, and failure signals |
+| $I$ | Invariants | Safety, semantics, conservation laws, or other preserved properties |
+| $R$ | Relations | Calls, composes, refines, substitutes, depends on, transfers from/to |
+| $\Delta$ | Residual | Known or hypothesized applicability, adaptation, and validation gaps |
+| $E$ | Evidence | Tests, traces, measurements, counterexamples, and provenance |
+| $V$ | Version and governance | Identity, revision, confidence policy, and lifecycle status |
 
 This extends the compact MET-001 notation by separating **outcome contract** and **version governance** from the transformation and evidence fields. It is a conceptual model, not yet a canonical serialization format. `SPEC-001` should establish normative field definitions and conformance tests.
 
@@ -136,11 +136,11 @@ Execution slices are useful for replay, debugging, instrumentation, and candidat
 
 A **state–constraint slice** captures a transition in both system state and the constraints governing feasible actions:
 
-\[
+$$
 (S_t,C_t) \xrightarrow{a_t,\,\delta_t} (S_{t+1},C_{t+1}).
-\]
+$$
 
-Here \(C_t\) may include physical contact constraints, resource limits, interface contracts, or strategic restrictions. In the broader CDE formulation, constraints may themselves evolve; they need not be static throughout the episode.
+Here $C_t$ may include physical contact constraints, resource limits, interface contracts, or strategic restrictions. In the broader CDE formulation, constraints may themselves evolve; they need not be static throughout the episode.
 
 For a robot, changing from back contact to hand-and-knee support is more informative than an arbitrary half-second interval. For code, changing from synchronous completion to cancellable asynchronous execution may alter the contract and error-handling constraints. For a beam model, changing support boundary conditions changes the admissible solution space even when governing equations remain related.
 
@@ -150,9 +150,9 @@ A state–constraint slice is especially valuable when the **same visible action
 
 A **learning slice** describes a revision in a method representation or its selection policy across trials:
 
-\[
+$$
 (M_k,E_k) \xrightarrow{\delta_k^{\mathrm{learn}}} (M_{k+1},E_{k+1}).
-\]
+$$
 
 Examples include revising a robot recovery strategy after discovering an unstable contact order; adding a cancellation invariant to a code-adaptation method; or changing a chess strategy's applicability conditions after a counterexample.
 
@@ -174,29 +174,29 @@ One execution may contain several state–constraint transitions. One learning r
 
 Methods often form a hierarchy:
 
-\[
+$$
 \text{task} \rightarrow \text{subgoals} \rightarrow \text{skills} \rightarrow \text{controls} \rightarrow \text{parameters}.
-\]
+$$
 
 For robot recovery, a task-level MTU may compose posture transition, support establishment, rising, and balance maintenance. Each skill may call a parameterized controller. In software, a high-level migration method may compose interface transformation, concurrency control, testing, and rollback. In chess, a strategic plan may invoke positional motifs and tactical calculation.
 
 ### 4.1 Parameter learning remains inside the method stack
 
-Let a low-level skill be \(\pi_{\theta}(a\mid s,g)\), a learned policy conditioned on state and subgoal. An MTU can wrap this policy with an entry contract, termination condition, safety invariants, and empirical evidence. Consequently:
+Let a low-level skill be $\pi_{\theta}(a\mid s,g)$, a learned policy conditioned on state and subgoal. An MTU can wrap this policy with an entry contract, termination condition, safety invariants, and empirical evidence. Consequently:
 
-\[
+$$
 \text{MTU} \supseteq \text{structural contract} + \text{optional parameterized implementation}.
-\]
+$$
 
 This is an implementation pattern, not a universal identity. Neural parameter learning may already acquire sophisticated reusable skills, and a purely symbolic MTU may perform poorly. MET's empirical question is whether the *explicit wrapper, composition, and ledger* add transfer value beyond strong learned-policy baselines.
 
 ### 4.2 Composition contracts
 
-For \(M_A\) followed by \(M_B\), composition is admissible only if the postconditions of \(M_A\) establish the required preconditions of \(M_B\), or an explicitly verified bridging operation closes the gap:
+For $M_A$ followed by $M_B$, composition is admissible only if the postconditions of $M_A$ establish the required preconditions of $M_B$, or an explicitly verified bridging operation closes the gap:
 
-\[
+$$
 O_A \models P_B \quad \text{or} \quad \exists B_{A\to B}\text{ with validated bridge contract}.
-\]
+$$
 
 A successful historical sequence is evidence for possible composition, not proof of safe composition under new conditions. Composition must also check invariants and cumulative costs.
 
@@ -223,16 +223,16 @@ These are **hypotheses for boundaries**, not automatic proof of a useful unit.
 
 ### 5.2 A provisional objective
 
-Given a segmentation \(\mathcal P\), consider:
+Given a segmentation $\mathcal P$, consider:
 
-\[
+$$
 J(\mathcal P) = \alpha\,\widehat{L}_{\mathrm{transfer}}(\mathcal P)
 +\beta\,C_{\mathrm{interface}}(\mathcal P)
 +\gamma\,C_{\mathrm{storage}}(\mathcal P)
 +\eta\,C_{\mathrm{validation}}(\mathcal P).
-\]
+$$
 
-Here \(\widehat{L}_{\mathrm{transfer}}\) estimates held-out transfer loss; the remaining terms penalize interface, storage, and validation costs. The goal is not maximal fragmentation but **a useful tradeoff between reuse and complexity**. Estimates must be derived without leaking held-out evaluation cases into segmentation selection.
+Here $\widehat{L}_{\mathrm{transfer}}$ estimates held-out transfer loss; the remaining terms penalize interface, storage, and validation costs. The goal is not maximal fragmentation but **a useful tradeoff between reuse and complexity**. Estimates must be derived without leaking held-out evaluation cases into segmentation selection.
 
 ### 5.3 Split, merge, retain, and retire
 
@@ -262,10 +262,10 @@ Robot recovery illustrates why action slicing and learning slicing differ. A con
 
 ### 7.1 A possible recovery hierarchy
 
-\[
+$$
 \text{ground pose} \to \text{establish support} \to \text{shift center of mass}
 \to \text{rise} \to \text{stabilize}.
-\]
+$$
 
 These are **candidate conceptual phases**. Actual optimal segmentation depends on morphology, actuation, contacts, and learned behavior. A real controller may use continuous transitions that do not align with human labels.
 
@@ -273,15 +273,15 @@ These are **candidate conceptual phases**. Actual optimal segmentation depends o
 
 A fall, unsuccessful attempt, or temporarily inaccessible posture is **not automatically a permanent No Branch**. A state may become recoverable after the system learns a new maneuver, acquires a tool, or changes constraints. Store negative knowledge as a conditional claim:
 
-\[
+$$
 N=(\text{state region},\text{action family},\text{conditions},\text{evidence},\text{revisit trigger}).
-\]
+$$
 
 This enables *negation reactivation*: re-evaluate an earlier exclusion when assumptions change. A failed trial is evidence about that trial and its conditions, not proof of universal impossibility.
 
 ### 7.3 Two kinds of closure
 
-**Safety closure** concerns a set \(K\) that a controlled system can keep invariant under admissible actions. **Recoverability closure** concerns states from which a policy can return to a target set \(G\) in finite time, under stated disturbances and resource limits. They are distinct. A robot may safely remain crouched without being able to stand; it may also temporarily enter a risky posture yet remain recoverable.
+**Safety closure** concerns a set $K$ that a controlled system can keep invariant under admissible actions. **Recoverability closure** concerns states from which a policy can return to a target set $G$ in finite time, under stated disturbances and resource limits. They are distinct. A robot may safely remain crouched without being able to stand; it may also temporarily enter a risky posture yet remain recoverable.
 
 These concepts are related to viability theory, reachability, and control invariance. MET's proposed contribution is not inventing closure theory but **representing verified recovery procedures and their boundaries as transferable method knowledge**.
 
@@ -351,13 +351,13 @@ An update should not be promoted merely because an LLM explains it persuasively 
 
 ### 11.1 The method-learning loop
 
-\[
+$$
 \text{Observe/Question}
 \to \text{Localize}
 \to \text{Slice/Adapt}
 \to \text{Execute/Validate}
 \to \text{Consolidate/Relay}.
-\]
+$$
 
 A loop's existence does not prove learning. **Learning evidence** requires improvement on later, previously unseen tasks relative to appropriate baselines, with the costs of extraction, indexing, validation, and retrieval included.
 

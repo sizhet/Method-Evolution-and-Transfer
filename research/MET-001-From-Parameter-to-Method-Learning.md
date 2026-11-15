@@ -31,7 +31,7 @@ The immediate motivation is not to replace neural learning. It is to investigate
 
 ### 1.2 Parameter learning is not the opposite of method learning
 
-Let a parameterized system be represented by a policy or predictor \(f_{\theta}\), where \(\theta\) denotes learned parameters. Parameter learning changes \(\theta\) to improve performance. This process may learn abstractions, skills, plans, algorithms, and strategies. Accordingly, **parameter learning can already be method learning in a behavioral or representational sense**.
+Let a parameterized system be represented by a policy or predictor $f_{\theta}$, where $\theta$ denotes learned parameters. Parameter learning changes $\theta$ to improve performance. This process may learn abstractions, skills, plans, algorithms, and strategies. Accordingly, **parameter learning can already be method learning in a behavioral or representational sense**.
 
 MET therefore uses a narrower operational distinction:
 
@@ -69,22 +69,22 @@ None of these hypotheses is established by this document. Each requires operatio
 
 For research purposes, a Method Transfer Unit may be represented as:
 
-\[
+$$
 M=(G,S,P,T,R,\Delta,I,E)
-\]
+$$
 
 where:
 
 | Symbol | Field | Intended meaning |
 |---|---|---|
-| \(G\) | Goal | Task objective or desired outcome |
-| \(S\) | State | Relevant context, state variables, or state abstraction |
-| \(P\) | Preconditions | Applicability and initiation conditions |
-| \(T\) | Transformation | Program, policy, procedure, search rule, or structured operation |
-| \(R\) | Relations | Dependencies, composition, substitution, refinement, and transfer links |
-| \(\Delta\) | Residual | Known or estimated gaps, mismatches, and unresolved conditions |
-| \(I\) | Invariants | Constraints that must remain satisfied |
-| \(E\) | Evidence | Tests, provenance, outcomes, confidence qualifications, and version history |
+| $G$ | Goal | Task objective or desired outcome |
+| $S$ | State | Relevant context, state variables, or state abstraction |
+| $P$ | Preconditions | Applicability and initiation conditions |
+| $T$ | Transformation | Program, policy, procedure, search rule, or structured operation |
+| $R$ | Relations | Dependencies, composition, substitution, refinement, and transfer links |
+| $\Delta$ | Residual | Known or estimated gaps, mismatches, and unresolved conditions |
+| $I$ | Invariants | Constraints that must remain satisfied |
+| $E$ | Evidence | Tests, provenance, outcomes, confidence qualifications, and version history |
 
 This tuple is **a conceptual starting point**, not a finalized schema. Some fields may be unknown or only partially observable. Unknown values must be marked explicitly rather than silently filled with plausible guesses. The executable and serialization contracts belong to `SPEC-001-Method-Transfer-Unit-IR.md`.
 
@@ -136,13 +136,13 @@ A chess player regularly faces positions not previously encountered in exactly t
 
 MET proposes **Directional Method Transfer (DMT)** to investigate whether validated patterns can serve as *directional evidence* for unfamiliar problems.
 
-Let \(\mathcal{A}=\{P_1,\ldots,P_k\}\) be candidate favorable patterns or **method attractor references**. The term *attractor* is heuristic here and does not assert a dynamical-systems attractor. For a current state \(s\), action \(a\), and candidate target pattern \(P\), a provisional score may combine:
+Let $\mathcal{A}=\{P_1,\ldots,P_k\}$ be candidate favorable patterns or **method attractor references**. The term *attractor* is heuristic here and does not assert a dynamical-systems attractor. For a current state $s$, action $a$, and candidate target pattern $P$, a provisional score may combine:
 
-\[
+$$
 Q(s,a,P)=w_1 V(s')-w_2 R(s',P)+w_3 F(s')-w_4 C(a),
-\]
+$$
 
-where \(s'\) is a candidate successor, \(V\) is task value, \(R\) is structural residual, \(F\) estimates future feasibility or freedom of action, and \(C\) captures risk and cost. This expression is illustrative, not a universal objective; dimensions and weights require calibration.
+where $s'$ is a candidate successor, $V$ is task value, $R$ is structural residual, $F$ estimates future feasibility or freedom of action, and $C$ captures risk and cost. This expression is illustrative, not a universal objective; dimensions and weights require calibration.
 
 Crucially, **good transfer need not monotonically reduce residual**. A chess sacrifice or robot's preparatory lowering of its center of mass may temporarily move away from a superficial target while improving long-horizon outcomes. DMT must therefore accommodate multi-step lookahead, opponents or disturbances, reachability, and strategic reversals.
 
@@ -198,9 +198,9 @@ Every stage should emit an **Explicit Leftover**: unknown assumptions, unsupport
 
 **A repository that grows is not necessarily a system that learns.** Evidence of method learning requires measurable improvements attributable to retained experience on genuinely new tasks. A suitable outcome vector is:
 
-\[
+$$
 \mathcal{M}=(\text{success},\text{quality},\text{cost},\text{latency},\text{transfer},\text{retention},\text{negative-transfer}).
-\]
+$$
 
 No single metric is sufficient. A higher success rate that requires vastly greater compute or repeated hidden retries may not represent a useful gain.
 

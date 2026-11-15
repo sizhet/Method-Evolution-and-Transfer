@@ -62,11 +62,11 @@ A task record contains the goal, observations, environment version, constraints,
 
 An MTU is a conditional, reusable description of a transformation or strategy. A conceptual representation is:
 
-\[
+$$
 M=(G,S,P,T,O,I,R,\Delta,E,V),
-\]
+$$
 
-where \(G\) is goal, \(S\) state interface, \(P\) preconditions, \(T\) transformation or policy, \(O\) expected outcomes, \(I\) invariants, \(R\) relations, \(\Delta\) residual information, \(E\) evidence, and \(V\) version/provenance. This is a conceptual tuple, not yet a canonical serialization schema; SPEC-001 will fix field-level requirements.
+where $G$ is goal, $S$ state interface, $P$ preconditions, $T$ transformation or policy, $O$ expected outcomes, $I$ invariants, $R$ relations, $\Delta$ residual information, $E$ evidence, and $V$ version/provenance. This is a conceptual tuple, not yet a canonical serialization schema; SPEC-001 will fix field-level requirements.
 
 An MTU can reference executable code, a parameterized policy, a plan, a search heuristic, or a human-readable procedure. These forms have different validation affordances. No single representation should be assumed universally sufficient.
 
@@ -92,9 +92,9 @@ The **Learning Ledger** is an append-only or audit-preserving record of hypothes
 
 The proposed canonical loop is:
 
-\[
+$$
 \boxed{\text{Observe/Question}\rightarrow\text{Localize/Retrieve}\rightarrow\text{Bridge/Generate}\rightarrow\text{Execute/Validate}\rightarrow\text{Consolidate/Relay}}
-\]
+$$
 
 Feedback can return to any earlier stage. The sequence is a **logical protocol**, not a requirement that every implementation execute five separate software services.
 
@@ -190,11 +190,11 @@ A failed branch may mean an infeasible action, a budget-exhausted search, an uns
 
 Residuals are useful only when they influence decisions and can be checked. For each candidate transfer, record:
 
-\[
+$$
 \mathcal R(M,T)=\bigl(R_{app},R_{trans},R_{val}\bigr),
-\]
+$$
 
-where \(T\) is the target task. Each component can be a set of obligations with severity, uncertainty, and evidence, rather than a numerical distance.
+where $T$ is the target task. Each component can be a set of obligations with severity, uncertainty, and evidence, rather than a numerical distance.
 
 A useful loop asks:
 
@@ -226,7 +226,7 @@ Segmentation is itself a hypothesis: splitting a method may improve localization
 
 ### 6.2 Parameterized policies inside MTUs
 
-An MTU can invoke a neural policy \(\pi_\theta\). The learned parameters may implement motor control or high-level decisions, while the MTU makes entry conditions, exit conditions, dependencies, evidence, and reuse boundaries explicit. Parameter learning and method learning are **compatible descriptions at different interfaces**, not mutually exclusive classes of intelligence.
+An MTU can invoke a neural policy $\pi_\theta$. The learned parameters may implement motor control or high-level decisions, while the MTU makes entry conditions, exit conditions, dependencies, evidence, and reuse boundaries explicit. Parameter learning and method learning are **compatible descriptions at different interfaces**, not mutually exclusive classes of intelligence.
 
 ## 7. Directional Method Transfer Inside the Loop
 
@@ -236,16 +236,16 @@ The direction policy should consider **value, reachability, uncertainty, constra
 
 A conceptual candidate ranking is:
 
-\[
+$$
 Q(s,a,P)=\widehat V(s',P)-\lambda\widehat{Risk}(s,a)
 -\mu\widehat{Cost}(a)+\nu\widehat{OptionValue}(s'),
-\]
+$$
 
-where \(P\) is a conditional success pattern and \(s'\) is a predicted successor. This is a design sketch, not a calibrated universal formula. Adversarial tasks require opponent responses; stochastic environments require uncertainty-aware evaluation; constrained tasks may need hard feasibility gates before ranking.
+where $P$ is a conditional success pattern and $s'$ is a predicted successor. This is a design sketch, not a calibrated universal formula. Adversarial tasks require opponent responses; stochastic environments require uncertainty-aware evaluation; constrained tasks may need hard feasibility gates before ranking.
 
 ### 7.1 Direction learning as a distinct artifact
 
-A **Directional Transfer Rule** may record: under conditions \(C\), exploring target pattern \(P\) tended to outperform alternatives according to evidence \(E\), with counterexamples \(N\). Such rules can be learned, revised, and relayed without claiming they always apply. A method registry may therefore store both *how to act* and *which directions have been worth investigating*.
+A **Directional Transfer Rule** may record: under conditions $C$, exploring target pattern $P$ tended to outperform alternatives according to evidence $E$, with counterexamples $N$. Such rules can be learned, revised, and relayed without claiming they always apply. A method registry may therefore store both *how to act* and *which directions have been worth investigating*.
 
 ## 8. LLM–MET Division of Labor
 
@@ -460,14 +460,14 @@ Use disjoint source tasks, development tasks, and held-out target tasks. Where f
 
 ### 18.4 Operational learning-gain criterion
 
-Let \(J\) be a predeclared target-task performance metric, and let \(C\) include retrieval, proposal, validation, and storage costs. A study may report:
+Let $J$ be a predeclared target-task performance metric, and let $C$ include retrieval, proposal, validation, and storage costs. A study may report:
 
-\[
+$$
 \Delta J=\mathbb E[J(\text{MET on held-out tasks})]
 -\mathbb E[J(\text{strong matched baseline})].
-\]
+$$
 
-The expectation should be estimated over repeated tasks or trials with uncertainty intervals. A positive \(\Delta J\) at **unmatched** cost is not sufficient to establish an efficiency gain. Report both quality and cost rather than hiding their tradeoff in a single unexplained scalar.
+The expectation should be estimated over repeated tasks or trials with uncertainty intervals. A positive $\Delta J$ at **unmatched** cost is not sufficient to establish an efficiency gain. Report both quality and cost rather than hiding their tradeoff in a single unexplained scalar.
 
 ### 18.5 Failure as a legitimate outcome
 

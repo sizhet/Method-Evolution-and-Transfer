@@ -75,32 +75,32 @@ The term **Method Attractor** is used here for a conditional, evidence-bearing *
 
 Let a task be described by
 
-\[
+$$
 \tau=(\mathcal S,\mathcal A,T,G,C,\mathcal E),
-\]
+$$
 
-where \(\mathcal S\) is the state space, \(\mathcal A\) the available actions or method operators, \(T\) the transition model (possibly unknown or stochastic), \(G\) the task objective, \(C\) the constraints, and \(\mathcal E\) the evidence and evaluation protocol. In adversarial domains, \(T\) must account for opponent choices; in stochastic domains it may be a transition distribution.
+where $\mathcal S$ is the state space, $\mathcal A$ the available actions or method operators, $T$ the transition model (possibly unknown or stochastic), $G$ the task objective, $C$ the constraints, and $\mathcal E$ the evidence and evaluation protocol. In adversarial domains, $T$ must account for opponent choices; in stochastic domains it may be a transition distribution.
 
-Let \(\mathcal P=\{P_1,\ldots,P_k\}\) be a library of conditional success patterns. Each pattern has an applicability predicate, representation, claimed benefit, evidence, uncertainty, and known failure conditions.
+Let $\mathcal P=\{P_1,\ldots,P_k\}$ be a library of conditional success patterns. Each pattern has an applicability predicate, representation, claimed benefit, evidence, uncertainty, and known failure conditions.
 
 DMT seeks a policy for selecting candidate patterns and candidate transformations:
 
-\[
+$$
 (\hat P,\hat m)=\Pi_{\mathrm{DMT}}(s,\tau,\mathcal P,\mathcal M,\mathcal L),
-\]
+$$
 
-where \(\mathcal M\) is the MTU registry and \(\mathcal L\) is the learning ledger. The goal is not to minimize structural distance alone, but to improve independently measured task utility under a specified budget.
+where $\mathcal M$ is the MTU registry and $\mathcal L$ is the learning ledger. The goal is not to minimize structural distance alone, but to improve independently measured task utility under a specified budget.
 
 A useful evaluation target is:
 
-\[
+$$
 \Delta_{\mathrm{DMT}}=
 J(\Pi_{\mathrm{DMT}};\mathcal T_{\mathrm{test}},B)
 -
 J(\Pi_{\mathrm{baseline}};\mathcal T_{\mathrm{test}},B),
-\]
+$$
 
-where \(B\) is a matched computation, data, and/or tool budget. The sign of \(\Delta_{\mathrm{DMT}}\) is an empirical result, not assumed positive.
+where $B$ is a matched computation, data, and/or tool budget. The sign of $\Delta_{\mathrm{DMT}}$ is an empirical result, not assumed positive.
 
 ## 4. Method Attractors: Representing Successful Patterns
 
@@ -160,18 +160,18 @@ A **Directional Transfer Residual (DTR)** is a structured account of the differe
 
 A provisional representation is
 
-\[
+$$
 DTR(s,P,\tau)=
 (\Delta_f,\Delta_c,\Delta_r,\Delta_u,\Delta_e),
-\]
+$$
 
 where:
 
-- \(\Delta_f\): feature/relational differences;
-- \(\Delta_c\): constraint or applicability mismatches;
-- \(\Delta_r\): reachability and transition barriers;
-- \(\Delta_u\): uncertainty, missing observations, or model limitations;
-- \(\Delta_e\): evidence gaps for the claimed transfer benefit.
+- $\Delta_f$: feature/relational differences;
+- $\Delta_c$: constraint or applicability mismatches;
+- $\Delta_r$: reachability and transition barriers;
+- $\Delta_u$: uncertainty, missing observations, or model limitations;
+- $\Delta_e$: evidence gaps for the claimed transfer benefit.
 
 DTR is a **direction-specific view of MTR**, not a replacement for MET-003's broader Applicability, Transformation, and Validation Residuals. Mapping between the two should be explicit:
 
@@ -189,9 +189,9 @@ A residual can be represented symbolically, numerically, as a graph edit, or as 
 
 A common but dangerous simplification is to choose actions satisfying
 
-\[
+$$
 d(s_{t+1},P)<d(s_t,P)
-\]
+$$
 
 at every step. This fails whenever successful plans require detours, sacrifices, temporary instability, or intermediate states that appear less similar to the target.
 
@@ -201,18 +201,18 @@ A valid plan may temporarily increase DTR while improving long-horizon utility, 
 
 ## 6. Directional Scoring: Beyond Nearest-Pattern Retrieval
 
-A candidate action \(a\), method \(m\), or short trajectory \(\xi\) can be scored relative to pattern \(P\). One provisional heuristic is
+A candidate action $a$, method $m$, or short trajectory $\xi$ can be scored relative to pattern $P$. One provisional heuristic is
 
-\[
+$$
 Q(s,a,P)=
  w_v\,\widehat V(s')
  -w_d\,\widehat D(s',P)
  +w_o\,\widehat O(s')
  -w_c\,\widehat C(a)
  -w_u\,\widehat U(s',P),
-\]
+$$
 
-where \(s'=T(s,a)\), \(\widehat V\) estimates task value, \(\widehat D\) estimates structural residual, \(\widehat O\) estimates future options/recoverability, \(\widehat C\) estimates cost or risk, and \(\widehat U\) penalizes unsupported confidence. The weights are task-specific, and this expression is an **illustrative scoring family**, not a validated universal equation.
+where $s'=T(s,a)$, $\widehat V$ estimates task value, $\widehat D$ estimates structural residual, $\widehat O$ estimates future options/recoverability, $\widehat C$ estimates cost or risk, and $\widehat U$ penalizes unsupported confidence. The weights are task-specific, and this expression is an **illustrative scoring family**, not a validated universal equation.
 
 ### 6.1 Hard constraints before soft ranking
 
@@ -222,16 +222,16 @@ Safety, legality of moves, type correctness, conservation laws, or other hard co
 
 For chess and other adversarial settings, scoring must consider opponent responses. A schematic robust form is
 
-\[
+$$
 Q_{\mathrm{adv}}(s,a,P)
 =\min_{b\in\mathcal B(s,a)}\widehat J(s,a,b;P),
-\]
+$$
 
 with appropriate changes for probabilistic opponents, deeper search, and imperfect information. DMT can guide move ordering or evaluation; it does not supersede minimax, alpha–beta, Monte Carlo tree search, or learned value models.
 
 ### 6.3 Counterfactual and opportunity cost
 
-The question is not simply whether an action approaches \(P\), but whether it is better than plausible alternatives. Direction evaluation should include competing attractors, alternative plans, and the cost of committing to a direction that later proves unsuitable.
+The question is not simply whether an action approaches $P$, but whether it is better than plausible alternatives. Direction evaluation should include competing attractors, alternative plans, and the cost of committing to a direction that later proves unsuitable.
 
 ## 7. Structural Localization for Direction Selection
 
@@ -266,11 +266,11 @@ A proposed loop:
 
 The state may evolve together with the constraint representation:
 
-\[
+$$
 (P_t,S_t)\longrightarrow(P_{t+1},S_{t+1}),
-\]
+$$
 
-where \(P_t\) denotes the applicable constraints/policy context here, **not** a Method Attractor. To avoid notation collision, implementation specifications should use distinct identifiers such as `constraint_set_t` and `attractor_id`.
+where $P_t$ denotes the applicable constraints/policy context here, **not** a Method Attractor. To avoid notation collision, implementation specifications should use distinct identifiers such as `constraint_set_t` and `attractor_id`.
 
 ### 8.1 Path memory and loop control
 
@@ -347,10 +347,10 @@ DMT supports a second-order learning question: **which success pattern should be
 
 A direction-selection record may include:
 
-\[
+$$
 L_D=(\text{context},\text{candidate patterns},\text{chosen direction},
 \text{alternatives},\text{outcome},\text{evidence}).
-\]
+$$
 
 Accumulated records can train or update a directional policy, symbolic rule, retrieval ranker, or parameterized controller. The implementation may be symbolic, neural, or hybrid.
 

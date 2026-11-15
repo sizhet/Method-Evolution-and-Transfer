@@ -47,37 +47,37 @@ SML does not establish that UTN, graph indexing, or differential trees outperfor
 
 ## 2. Formal Setting and Notation
 
-Let the method repository be \(\mathcal M=\{M_1,\ldots,M_n\}\), where each MTU is represented by a versioned record with a goal, state and interface model, preconditions, transformation or policy, invariants, outcome contract, relations, residual history, and evidence. A target task is \(T=(G_T,S_T,C_T,E_T)\): goal, observed or assumed state, constraints, and available evidence.
+Let the method repository be $\mathcal M=\{M_1,\ldots,M_n\}$, where each MTU is represented by a versioned record with a goal, state and interface model, preconditions, transformation or policy, invariants, outcome contract, relations, residual history, and evidence. A target task is $T=(G_T,S_T,C_T,E_T)$: goal, observed or assumed state, constraints, and available evidence.
 
 A candidate localization is a tuple
 
-\[
+$$
 L_i=(M_i,\phi_i,\rho_i,\eta_i,\nu_i),
-\]
+$$
 
 where:
 
-- \(M_i\): candidate source MTU or composition;
-- \(\phi_i\): proposed mapping of source objects, roles, types, and relations into the target;
-- \(\rho_i\): structured Method Transfer Residual (MTR);
-- \(\eta_i\): evidence and uncertainty attached to the mapping and residual;
-- \(\nu_i\): proposed verification or falsification procedure.
+- $M_i$: candidate source MTU or composition;
+- $\phi_i$: proposed mapping of source objects, roles, types, and relations into the target;
+- $\rho_i$: structured Method Transfer Residual (MTR);
+- $\eta_i$: evidence and uncertainty attached to the mapping and residual;
+- $\nu_i$: proposed verification or falsification procedure.
 
 The localization operator is conceptually
 
-\[
+$$
 \mathcal L(T,\mathcal M,B)\rightarrow \{L_{i_1},\ldots,L_{i_k}\},
-\]
+$$
 
-where \(B\) is a search and validation budget. This is an interface definition, not a proven algorithmic guarantee. If no candidate meets the minimum evidence threshold, the output must allow **no justified candidate found**, rather than fabricate a match.
+where $B$ is a search and validation budget. This is an interface definition, not a proven algorithmic guarantee. If no candidate meets the minimum evidence threshold, the output must allow **no justified candidate found**, rather than fabricate a match.
 
 The MTR follows MET-003's three main categories:
 
-\[
+$$
 \rho_i=(R_A,R_X,R_V),
-\]
+$$
 
-with applicability residual \(R_A\), transformation residual \(R_X\), and validation residual \(R_V\). Each may be structured, partially ordered, uncertain, and conditional. A low transformation cost cannot compensate for a violated safety invariant.
+with applicability residual $R_A$, transformation residual $R_X$, and validation residual $R_V$. Each may be structured, partially ordered, uncertain, and conditional. A low transformation cost cannot compensate for a violated safety invariant.
 
 ---
 
@@ -199,7 +199,7 @@ MRG is not novel simply because it uses nodes and edges. Its proposed contributi
 
 Calling Graphs expose which components, tools, or submethods are invoked, and what consequences a change may propagate through. They are especially useful for AI coding and OCSRE-style code governance.
 
-For a source method \(M\) and target change request \(\delta\), a dependency localization procedure can:
+For a source method $M$ and target change request $\delta$, a dependency localization procedure can:
 
 1. Identify the affected entry point and its calling context.
 2. Trace direct and transitive dependencies.
@@ -253,11 +253,11 @@ A retrieval score alone is insufficient. SML needs a decision policy that combin
 
 One provisional formulation is:
 
-\[
+$$
 Q(L_i\mid T)=\alpha A_i+\beta U_i+\gamma D_i-\delta C_i-\epsilon R_i^{risk}-\zeta H_i,
-\]
+$$
 
-where \(A_i\) is alignment quality, \(U_i\) estimated transfer utility, \(D_i\) directional promise, \(C_i\) adaptation and validation cost, \(R_i^{risk}\) risk, and \(H_i\) uncertainty or evidence deficit. These terms are not presumed commensurable; calibrated scoring or constrained multi-objective selection is required. The expression is a candidate engineering heuristic, not a validated law.
+where $A_i$ is alignment quality, $U_i$ estimated transfer utility, $D_i$ directional promise, $C_i$ adaptation and validation cost, $R_i^{risk}$ risk, and $H_i$ uncertainty or evidence deficit. These terms are not presumed commensurable; calibrated scoring or constrained multi-objective selection is required. The expression is a candidate engineering heuristic, not a validated law.
 
 ### 8.1 Hard constraints before ranking
 
@@ -283,17 +283,17 @@ MET can persist which localization features predicted successful transfer and up
 
 MET's Directional Method Transfer (DMT) addresses a situation where the target has no close precedent, but prior successful patterns provide useful search guidance. In chess, a player may seek favorable structural conditions rather than reproduce a previously seen board. In robotics, a recovery controller may seek a stable support configuration rather than minimize instantaneous geometric distance to standing upright.
 
-Let \(\mathcal P\) be a library of evidence-bearing target patterns or *method attractors*. A candidate action or method transformation \(a\) may be prioritized by expected improvement in downstream task value, reachability, and controllability, not simply by closeness to \(P\in\mathcal P\).
+Let $\mathcal P$ be a library of evidence-bearing target patterns or *method attractors*. A candidate action or method transformation $a$ may be prioritized by expected improvement in downstream task value, reachability, and controllability, not simply by closeness to $P\in\mathcal P$.
 
-\[
+$$
 Q_{dir}(s,a,P)=\mathbb E[V(s')+\lambda F(s')-\mu Risk(s')-\kappa Cost(a)\mid s,a,P].
-\]
+$$
 
-Here \(V\) is task value and \(F\) denotes future feasible options. In adversarial environments, the expectation or minimax evaluation must incorporate opponent responses. The formula is illustrative and does not define a universal value function.
+Here $V$ is task value and $F$ denotes future feasible options. In adversarial environments, the expectation or minimax evaluation must incorporate opponent responses. The formula is illustrative and does not define a universal value function.
 
 ### 9.1 Non-monotonic progress
 
-A promising method may temporarily move away from a target pattern. Chess sacrifices and robot recovery maneuvers can increase short-term residual while improving long-term reachability. SML must not impose \(D(s_{t+1},P)<D(s_t,P)\) at every step. Directional localization should use bounded lookahead, option value, or other evidence-aware mechanisms.
+A promising method may temporarily move away from a target pattern. Chess sacrifices and robot recovery maneuvers can increase short-term residual while improving long-term reachability. SML must not impose $D(s_{t+1},P)<D(s_t,P)$ at every step. Directional localization should use bounded lookahead, option value, or other evidence-aware mechanisms.
 
 ### 9.2 Pattern provenance
 
@@ -468,10 +468,10 @@ SML and CDE should be assigned different primary responsibilities:
 
 A minimal MET loop is:
 
-\[
+$$
 \text{Observe}\rightarrow\text{Localize}\rightarrow\text{Propose}\rightarrow
 \text{Validate}\rightarrow\text{Consolidate/Relay}.
-\]
+$$
 
 SML should not require a full CDE runtime for small-gap coding tasks. CDE is an optional search engine introduced when multi-step or evolving-constraint transfer demonstrably benefits from it. This keeps the first implementation small and makes component contributions measurable.
 
@@ -658,9 +658,9 @@ Structural Method Localization proposes a concrete interface between stored meth
 
 The proposed workflow is:
 
-\[
+$$
 \boxed{\text{Find}\rightarrow\text{Align}\rightarrow\text{Locate Gap}\rightarrow\text{Prioritize}\rightarrow\text{Validate}\rightarrow\text{Learn/Relay}}
-\]
+$$
 
 The central engineering discipline is to keep a *localization hypothesis* distinct from a *verified transfer*. This permits LLMs to contribute rich implicit method knowledge without making their assertions the final arbiter of correctness. It also creates an incremental route from small-gap code adaptation to directional strategy transfer, CDE-assisted method evolution, and eventually collective method relay.
 
