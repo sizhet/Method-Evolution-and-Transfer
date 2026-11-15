@@ -95,8 +95,7 @@ A useful evaluation target is:
 
 $$
 \Delta_{\mathrm{DMT}}=
-J(\Pi_{\mathrm{DMT}};\mathcal T_{\mathrm{test}},B)
--
+J(\Pi_{\mathrm{DMT}};\mathcal T_{\mathrm{test}},B) -
 J(\Pi_{\mathrm{baseline}};\mathcal T_{\mathrm{test}},B),
 $$
 
