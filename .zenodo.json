@@ -1,0 +1,35 @@
+{
+  "title": "Method Evolution and Transfer (MET): A Specification-First Research Framework for Explicit Method Learning, Transfer, and Relay",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "<p>Method Evolution and Transfer (MET) is a specification-first research program investigating whether methods can be represented, localized, adapted, validated, retained, and relayed as explicit, conditional units of learning. It proposes Method Transfer Units (MTUs), Method Transfer Residuals (MTRs), structural method localization, directional method transfer, method-learning loops, scoped negative knowledge, and collective method relay.</p><p>Version 0.1.0 contains conceptual research papers, proposed specifications, illustrative cases, extensions, and a validation roadmap. The proposed mechanisms and their claimed potential advantages remain hypotheses: this release does not report independently verified benchmark gains or demonstrated autonomous method evolution. The accompanying claims registry, baselines, and testable hypotheses identify the evidence needed for future assessment.</p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    },
+    {
+      "name": "GPT-Obot"
+    }
+  ],
+  "version": "0.1.0",
+  "language": "eng",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "method learning",
+    "method transfer",
+    "structural intelligence",
+    "transfer learning",
+    "meta-learning",
+    "method transfer unit",
+    "method transfer residual",
+    "structural method localization",
+    "directional method transfer",
+    "negative knowledge",
+    "collective learning",
+    "method relay",
+    "specification-first research",
+    "validation and conformance"
+  ],
+  "notes": "Research proposal and specification release. No DOI, repository URL, publication date, or experimental results are asserted in this metadata pending confirmation."
+}
