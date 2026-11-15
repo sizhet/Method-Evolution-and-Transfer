@@ -31,7 +31,7 @@ The initial scope is deliberately narrow:
 
 - Straight, prismatic, linearly elastic beams with small deflections.
 - Euler–Bernoulli kinematics: plane cross sections remain plane and normal to the neutral axis.
-- Constant flexural rigidity \(EI>0\), unless explicitly varied in an extension.
+- Constant flexural rigidity $EI>0$, unless explicitly varied in an extension.
 - Static transverse loading and idealized supports.
 - Independent checks against analytical beam theory and equilibrium.
 
@@ -41,9 +41,9 @@ The study does **not** assume that these models remain valid for thick beams, la
 
 The source and target are deceptively similar. Both can be described by the same differential operator,
 
-\[
+$$
 EI\,w''''(x)=q(x),\qquad 0<x<L,
-\]
+$$
 
 under a consistent choice of load and deflection sign. Yet a solution method is not defined by its operator alone. It also depends on the boundary-value problem, admissible states, support model, and validation obligations.
 
@@ -62,77 +62,77 @@ This case primarily investigates the second meaning.
 
 ## 3. Source and Target Problems
 
-Let \(x\) run from the left end \(x=0\) to the right end \(x=L\). Take \(w(x)\) as positive downward deflection and \(q>0\) as downward uniform load. Use the convention
+Let $x$ run from the left end $x=0$ to the right end $x=L$. Take $w(x)$ as positive downward deflection and $q>0$ as downward uniform load. Use the convention
 
-\[
+$$
 M(x)=-EI\,w''(x),\qquad V(x)=M'(x),\qquad EI\,w''''(x)=q.
-\]
+$$
 
 This convention gives positive sagging moment for the simply supported case; signs of internal shear depend on the chosen section convention. The equations and all boundary statements must use one consistent convention.
 
 ### 3.1 Source: simply supported beam under uniform load
 
-An ideal pin at \(x=0\) and roller at \(x=L\) prevent vertical displacement but allow rotation. The displacement/moment boundary conditions are
+An ideal pin at $x=0$ and roller at $x=L$ prevent vertical displacement but allow rotation. The displacement/moment boundary conditions are
 
-\[
+$$
 w(0)=w(L)=0,\qquad w''(0)=w''(L)=0.
-\]
+$$
 
 The corresponding support reactions for a full-span uniform load are
 
-\[
+$$
 R_A=R_B=\frac{qL}{2}.
-\]
+$$
 
 A valid displacement field is
 
-\[
+$$
 w_{SS}(x)=\frac{q}{24EI}\bigl(L^3x-2Lx^3+x^4\bigr).
-\]
+$$
 
 It satisfies all four boundary conditions, the governing differential equation, and the familiar maximum deflection
 
-\[
+$$
 w_{SS,\max}=\frac{5qL^4}{384EI}\quad\text{at }x=L/2.
-\]
+$$
 
 The bending moment under the chosen convention is
 
-\[
+$$
 M_{SS}(x)=\frac{q}{2}x(L-x).
-\]
+$$
 
 ### 3.2 Target: cantilever beam under uniform load
 
-A clamp at \(x=0\) prevents both translation and rotation; the free end at \(x=L\) has zero applied tip moment and tip shear. The conditions become
+A clamp at $x=0$ prevents both translation and rotation; the free end at $x=L$ has zero applied tip moment and tip shear. The conditions become
 
-\[
+$$
 w(0)=w'(0)=0,\qquad w''(L)=w'''(L)=0.
-\]
+$$
 
 For the same uniform load, a valid deflection field is
 
-\[
+$$
 w_C(x)=\frac{q}{24EI}\bigl(6L^2x^2-4Lx^3+x^4\bigr).
-\]
+$$
 
 The tip displacement and slope are
 
-\[
+$$
 w_C(L)=\frac{qL^4}{8EI},\qquad w_C'(L)=\frac{qL^3}{6EI}.
-\]
+$$
 
 The internal bending moment is
 
-\[
+$$
 M_C(x)=-\frac{q}{2}(L-x)^2.
-\]
+$$
 
-The clamp supplies an upward reaction of magnitude \(qL\) and a resisting moment of magnitude \(qL^2/2\). The signs of support actions must be interpreted relative to the stated external-force convention.
+The clamp supplies an upward reaction of magnitude $qL$ and a resisting moment of magnitude $qL^2/2$. The signs of support actions must be interpreted relative to the stated external-force convention.
 
 ### 3.3 Why copying the source solution fails
 
-The simply supported field has \(w'_{SS}(0)=qL^3/(24EI)\neq0\), violating the cantilever clamp condition. At the cantilever free end, its third derivative is also nonzero, violating the zero-shear condition. Conversely, the cantilever solution generally does not satisfy the right-end displacement condition of a simply supported beam.
+The simply supported field has $w'_{SS}(0)=qL^3/(24EI)\neq0$, violating the cantilever clamp condition. At the cantilever free end, its third derivative is also nonzero, violating the zero-shear condition. Conversely, the cantilever solution generally does not satisfy the right-end displacement condition of a simply supported beam.
 
 Thus the shared differential equation does **not** license formula substitution.
 
@@ -142,13 +142,13 @@ Thus the shared differential equation does **not** license formula substitution.
 |---|---|---|---|
 | Linear elastic constitutive assumption | Present | Present | Retain if verified |
 | Euler–Bernoulli kinematics | Present | Present | Retain if applicable |
-| Governing operator \(EIw''''=q\) | Same | Same | Reuse |
-| Geometry and constant \(EI\) | Same in initial test | Same | Reuse |
-| Loading \(q\) | Uniform | Uniform | Reuse |
+| Governing operator $EIw''''=q$ | Same | Same | Reuse |
+| Geometry and constant $EI$ | Same in initial test | Same | Reuse |
+| Loading $q$ | Uniform | Uniform | Reuse |
 | Left support | Pin | Clamp | Replace |
 | Right support | Roller | Free | Replace |
-| Essential boundary conditions | \(w(0)=w(L)=0\) | \(w(0)=w'(0)=0\) | Reconstruct |
-| Natural boundary conditions | \(M(0)=M(L)=0\) | \(M(L)=V(L)=0\) | Reconstruct |
+| Essential boundary conditions | $w(0)=w(L)=0$ | $w(0)=w'(0)=0$ | Reconstruct |
+| Natural boundary conditions | $M(0)=M(L)=0$ | $M(L)=V(L)=0$ | Reconstruct |
 | Reaction model | Two vertical reactions | Vertical force and moment at clamp | Recompute |
 | Integration constants | Source-specific | Target-specific | Recompute |
 | Solution validation | Source constraints | Target constraints | Replace and extend |
@@ -304,20 +304,20 @@ Rank candidate methods by physics compatibility, support semantics, residual com
 A candidate bridge may proceed as follows:
 
 1. Confirm target model assumptions and load case.
-2. Retain \(EIw''''=q\) and the common integration/solution machinery.
+2. Retain $EIw''''=q$ and the common integration/solution machinery.
 3. Replace the source support-to-constraint mapping with the target mapping.
 4. Solve the four target boundary constraints for the four integration constants.
 5. Recompute field quantities and support reactions.
 6. Evaluate target-specific independent checks.
 7. Record the bridge as proposed, tested, or verified according to actual evidence.
 
-A general solution for constant \(EI\) and uniform \(q\) is
+A general solution for constant $EI$ and uniform $q$ is
 
-\[
+$$
 w(x)=\frac{q x^4}{24EI}+c_3\frac{x^3}{6}+c_2\frac{x^2}{2}+c_1x+c_0,
-\]
+$$
 
-where the \(c_i\) incorporate the corresponding derivative constants. Applying the cantilever conditions yields the target expression given in Section 3.2. This derivation is preferable to formula copying because the changed constraints are explicit.
+where the $c_i$ incorporate the corresponding derivative constants. Applying the cantilever conditions yields the target expression given in Section 3.2. This derivation is preferable to formula copying because the changed constraints are explicit.
 
 ### 9.1 CDE interpretation
 
@@ -333,41 +333,41 @@ For the uniform-load cantilever solution, the following checks are available wit
 
 **Governing equation:**
 
-\[
+$$
 EI\,w_C''''(x)=q.
-\]
+$$
 
 **Clamp constraints:**
 
-\[
+$$
 w_C(0)=0,\qquad w_C'(0)=0.
-\]
+$$
 
 **Free-end constraints:**
 
-\[
+$$
 w_C''(L)=0,\qquad w_C'''(L)=0.
-\]
+$$
 
 **Reaction magnitudes:**
 
-\[
+$$
 |R|=qL,\qquad |M_{\mathrm{clamp}}|=\frac{qL^2}{2}.
-\]
+$$
 
 **Tip response:**
 
-\[
+$$
 w_C(L)=\frac{qL^4}{8EI},\qquad w_C'(L)=\frac{qL^3}{6EI}.
-\]
+$$
 
-**Dimensional checks:** \(qL^4/(EI)\) has units of length, \(qL^3/(EI)\) is dimensionless, and \(qL^2\) has units of moment.
+**Dimensional checks:** $qL^4/(EI)$ has units of length, $qL^3/(EI)$ is dimensionless, and $qL^2$ has units of moment.
 
-For the simply supported reference, \(w_{SS,\max}=5qL^4/(384EI)\). For identical \(q,L,E,I\), the ratio of cantilever tip deflection to simply supported midspan maximum is
+For the simply supported reference, $w_{SS,\max}=5qL^4/(384EI)$. For identical $q,L,E,I$, the ratio of cantilever tip deflection to simply supported midspan maximum is
 
-\[
+$$
 \frac{w_C(L)}{w_{SS,\max}}=\frac{48}{5}=9.6.
-\]
+$$
 
 This ratio is an illustrative reference check, not a universal support-effect ratio for arbitrary loads or beam geometries.
 
@@ -380,7 +380,7 @@ Recommended checks:
 1. Mesh refinement and convergence to analytical reference values.
 2. Residual force and moment equilibrium.
 3. Essential and natural boundary-condition residuals.
-4. Sensitivity to \(L\), \(E\), \(I\), and \(q\).
+4. Sensitivity to $L$, $E$, $I$, and $q$.
 5. Agreement within declared numerical tolerances.
 6. Detection of intentionally corrupted boundary mappings.
 
@@ -390,9 +390,9 @@ A numerical solver that uses the same erroneous support mapping as the candidate
 
 | Failure | Example | Required response |
 |---|---|---|
-| Source formula copied | Use \(w_{SS}\) for cantilever | Reject on boundary checks |
+| Source formula copied | Use $w_{SS}$ for cantilever | Reject on boundary checks |
 | Wrong support semantics | Treat clamp as pin | Localize support mapping error |
-| Wrong free-end constraints | Impose \(w(L)=0\) | Reject as wrong boundary-value problem |
+| Wrong free-end constraints | Impose $w(L)=0$ | Reject as wrong boundary-value problem |
 | Wrong reaction model | Keep two vertical reactions | Recompute equilibrium |
 | Sign inconsistency | Mix moment conventions | Normalize convention and re-evaluate |
 | Invalid model transfer | Use Euler–Bernoulli in shear-dominated regime without justification | Open applicability residual |
@@ -413,12 +413,12 @@ The target cantilever archetype can act as a **conditional method attractor**: a
 
 Direction selection should consider:
 
-\[
-\operatorname{score}(a)=\text{expected physical validity}
+$$
+\mathrm{score}(a)=\text{expected physical validity}
 +\text{expected transfer benefit}
 -\text{verification cost}
 -\text{risk of negative transfer},
-\]
+$$
 
 where terms are conceptual and require operational definitions and calibration. A close-looking candidate that violates a clamp condition must score below a more expensive but physically valid derivation.
 
@@ -432,13 +432,13 @@ This hypothesis is unverified.
 
 ### 15.2 Task families
 
-**Family A — controlled transfer:** Uniformly loaded, constant-\(EI\), simply supported to cantilever. This checks basic correctness and traceability, but is too familiar to establish a strong learning advantage.
+**Family A — controlled transfer:** Uniformly loaded, constant-$EI$, simply supported to cantilever. This checks basic correctness and traceability, but is too familiar to establish a strong learning advantage.
 
 **Family B — support variants:** Fixed–fixed, propped cantilever, mixed support conditions, and prescribed displacement/rotation cases where mathematically well-posed.
 
 **Family C — load variants:** Point loads, partial uniform loads, applied end moments, and piecewise loads.
 
-**Family D — property variants:** Piecewise constant \(EI\), varying \(EI(x)\), and model selection under explicitly stated assumptions.
+**Family D — property variants:** Piecewise constant $EI$, varying $EI(x)$, and model selection under explicitly stated assumptions.
 
 **Family E — transfer sequences:** Multiple related tasks with persistent MTU memory, including later tasks whose solution requires combining previously validated adaptations.
 
@@ -455,7 +455,7 @@ Baselines should be competent and allowed equivalent information, tooling, valid
 
 ### 15.4 Split and contamination controls
 
-Split by **problem families and transformation patterns**, not just numerical parameter values. Changing \(L\) or \(q\) in a memorized textbook example is weak evidence of method transfer. Hold out combinations of support type, loading, and property variation. Track whether candidate solutions are drawn from retrieved reference material or generated during the experiment.
+Split by **problem families and transformation patterns**, not just numerical parameter values. Changing $L$ or $q$ in a memorized textbook example is weak evidence of method transfer. Hold out combinations of support type, loading, and property variation. Track whether candidate solutions are drawn from retrieved reference material or generated during the experiment.
 
 ### 15.5 Metrics
 
@@ -683,12 +683,12 @@ The immediate research objective is therefore modest and measurable: **demonstra
 
 | Quantity | Simply supported | Cantilever |
 |---|---|---|
-| Left end | \(w(0)=0,\;w''(0)=0\) | \(w(0)=0,\;w'(0)=0\) |
-| Right end | \(w(L)=0,\;w''(L)=0\) | \(w''(L)=0,\;w'''(L)=0\) |
-| Maximum deflection magnitude | \(5qL^4/(384EI)\) | \(qL^4/(8EI)\) |
-| Location | \(x=L/2\) | \(x=L\) |
-| Vertical support reactions | \(qL/2\) each | \(qL\) at clamp |
-| Resisting support moment magnitude | zero at ideal pin/roller | \(qL^2/2\) at clamp |
+| Left end | $w(0)=0,\;w''(0)=0$ | $w(0)=0,\;w'(0)=0$ |
+| Right end | $w(L)=0,\;w''(L)=0$ | $w''(L)=0,\;w'''(L)=0$ |
+| Maximum deflection magnitude | $5qL^4/(384EI)$ | $qL^4/(8EI)$ |
+| Location | $x=L/2$ | $x=L$ |
+| Vertical support reactions | $qL/2$ each | $qL$ at clamp |
+| Resisting support moment magnitude | zero at ideal pin/roller | $qL^2/2$ at clamp |
 
 ### Appendix B — Suggested Minimal Experiment Record
 

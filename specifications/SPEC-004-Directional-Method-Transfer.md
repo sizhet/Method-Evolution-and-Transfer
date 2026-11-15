@@ -112,9 +112,9 @@ A system MUST NOT skip applicability checks merely because similarity scores are
 
 A conceptual candidate utility is
 
-\[
-U(a,P\mid s)=\mathbb{E}[V(s')]+\lambda_F\mathbb{E}[F(s')]-\lambda_R\widehat{R}(s',P)-\lambda_C C(a)-\lambda_H H(a)-\lambda_U\operatorname{Uncertainty}(a,P),
-\]
+$$
+U(a,P\mid s)=\mathbb{E}[V(s')]+\lambda_F\mathbb{E}[F(s')]-\lambda_R\widehat{R}(s',P)-\lambda_C C(a)-\lambda_H H(a)-\lambda_U\mathrm{Uncertainty}(a,P),
+$$
 
 where `P` is an attractor, `s'` a predicted successor, `V` task value, `F` future controllability or option value, `R` directional residual, `C` resource cost, `H` hazard/risk, and uncertainty captures model error. This is **illustrative**, not normative or universally calibrated. Implementations MAY use vector ranking, Pareto filtering, constrained optimization, minimax search, model predictive control, or learned evaluators instead.
 

@@ -339,9 +339,9 @@ Measure **both benefits and costs**:
 
 An illustrative net-benefit accounting is:
 
-\[
+$$
 \Delta U_{\mathrm{net}} = (U_{\mathrm{CMR}} - U_{\mathrm{control}}) - \lambda_C(C_{\mathrm{CMR}} - C_{\mathrm{control}}) - \lambda_R(R_{\mathrm{CMR}} - R_{\mathrm{control}}),
-\]
+$$
 
 where utility, cost, and risk are predeclared and normalized appropriately. The weights are domain- and policy-specific, not universal constants. Report raw components as well as any aggregate score.
 

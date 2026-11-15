@@ -87,25 +87,25 @@ A candidate MTU can contain one execution slice, several constraint slices, and 
 
 ## 5. Formal objects and notation
 
-Let a task episode be \(E=(G,S_0,A,O,C,Y,\mathcal{H})\), where \(G\) is the goal, \(S_0\) the initial state, \(A\) the action or transformation trace, \(O\) observations, \(C\) constraints, \(Y\) observed outcome, and \(\mathcal{H}\) the available learning history.
+Let a task episode be $E=(G,S_0,A,O,C,Y,\mathcal{H})$, where $G$ is the goal, $S_0$ the initial state, $A$ the action or transformation trace, $O$ observations, $C$ constraints, $Y$ observed outcome, and $\mathcal{H}$ the available learning history.
 
 A segmentation proposal is a versioned collection
 
-\[
+$$
 \Sigma = (\mathcal{U},\mathcal{B},\mathcal{R},\mathcal{P}),
-\]
+$$
 
-where \(\mathcal{U}\) is the set of candidate MTUs, \(\mathcal{B}\) their boundary definitions, \(\mathcal{R}\) typed inter-unit relations, and \(\mathcal{P}\) provenance links to source evidence. The units need not be disjoint in their explanatory coverage, but execution ownership and side-effect ownership must be unambiguous when required by a target runtime.
+where $\mathcal{U}$ is the set of candidate MTUs, $\mathcal{B}$ their boundary definitions, $\mathcal{R}$ typed inter-unit relations, and $\mathcal{P}$ provenance links to source evidence. The units need not be disjoint in their explanatory coverage, but execution ownership and side-effect ownership must be unambiguous when required by a target runtime.
 
-For a candidate unit \(u\), define:
+For a candidate unit $u$, define:
 
-\[
+$$
 u=(id,goal,I,pre,T,inv,post,scope,evidence,version,parents).
-\]
+$$
 
-Here \(I\) is the state interface, \(pre\) the preconditions, \(T\) the procedure or policy, \(inv\) invariants, \(post\) postconditions, and \(scope\) the tested applicability domain. A neural policy may be referenced by a stable artifact identifier and interface contract; it need not be rendered as symbolic pseudocode.
+Here $I$ is the state interface, $pre$ the preconditions, $T$ the procedure or policy, $inv$ invariants, $post$ postconditions, and $scope$ the tested applicability domain. A neural policy may be referenced by a stable artifact identifier and interface contract; it need not be rendered as symbolic pseudocode.
 
-The segmentation decision is contextual: \(\Sigma^*(D,B,V)\) depends on task distribution \(D\), resource budget \(B\), and available validator set \(V\). This notation **does not assert** that the global optimum can be computed or that it is unique.
+The segmentation decision is contextual: $\Sigma^*(D,B,V)$ depends on task distribution $D$, resource budget $B$, and available validator set $V$. This notation **does not assert** that the global optimum can be computed or that it is unique.
 
 ## 6. Segmentation operations
 
@@ -126,17 +126,17 @@ Operations may be proposed by a model, human, heuristic, or search procedure. A 
 
 No single structural score should be treated as ground truth. AMS can use a **multi-objective evaluation vector**:
 
-\[
+$$
 Q(\Sigma)=\bigl(T_{heldout},\ R_{valid},\ F_{localize},\ C_{run},\ C_{extract},\ C_{verify},\ N_{transfer},\ A_{audit}\bigr),
-\]
+$$
 
 where the components respectively track held-out transfer success, validated reuse, failure localization, runtime cost, extraction cost, verification cost, negative-transfer incidence, and auditability. Some are maximized and others minimized.
 
 A configurable decision rule may compare candidate decompositions under explicit constraints:
 
-\[
-\text{accept }\Sigma'\text{ only if }\operatorname{Safe}(\Sigma')\land\operatorname{EvidenceGate}(\Sigma')\land\operatorname{BudgetGate}(\Sigma').
-\]
+$$
+\text{accept }\Sigma'\text{ only if }\mathrm{Safe}(\Sigma')\land\mathrm{EvidenceGate}(\Sigma')\land\mathrm{BudgetGate}(\Sigma').
+$$
 
 Where measurements are noisy, require uncertainty intervals and predeclared thresholds. Do not collapse incomparable objectives into an unexplained scalar. A scalarized ranking is acceptable only if weights and trade-offs are recorded before evaluation.
 
@@ -217,11 +217,11 @@ A recipient must be able to distinguish **same method with new packaging**, **be
 
 A split can break an invariant that was enforced across the original unit. A merge can hide failure detection or introduce untracked side effects. AMS therefore requires both **local** and **compositional** checks.
 
-For each split \(u \rightarrow (u_1,\ldots,u_n)\), specify the intermediate states and obligations. If \(P\) is a precondition and \(Q\) a postcondition, a claimed refinement should demonstrate, within its scope, that composing the subunits preserves the intended contract:
+For each split $u \rightarrow (u_1,\ldots,u_n)$, specify the intermediate states and obligations. If $P$ is a precondition and $Q$ a postcondition, a claimed refinement should demonstrate, within its scope, that composing the subunits preserves the intended contract:
 
-\[
+$$
 \{P\}\;u_1;\cdots;u_n\;\{Q\}.
-\]
+$$
 
 The expression is a **proof obligation**, not proof by notation. Where formal verification is unavailable, use independent testing and state the unverified regions. For physical robots, safety-critical operations should be evaluated in simulation and under controlled oversight before any real-world deployment.
 

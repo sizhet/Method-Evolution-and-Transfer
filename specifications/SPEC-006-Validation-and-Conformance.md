@@ -208,22 +208,22 @@ An evaluation MUST distinguish: (1) training and method acquisition, (2) develop
 
 ### 9.4 Suggested formalization
 
-For held-out task set \(\mathcal T\), a budget-matched benefit can be estimated as
+For held-out task set $\mathcal T$, a budget-matched benefit can be estimated as
 
-\[
+$$
 \widehat{\Delta}_{\mathrm{MET}} = \frac{1}{|\mathcal T|}\sum_{t\in\mathcal T}
 \bigl(U_{\mathrm{MET}}(t)-U_{\mathrm{baseline}}(t)\bigr),
-\]
+$$
 
-where \(U\) is a predeclared utility that accounts for correctness and relevant costs. A positive point estimate alone is insufficient: report uncertainty, effect size, sample size, and adverse cases.
+where $U$ is a predeclared utility that accounts for correctness and relevant costs. A positive point estimate alone is insufficient: report uncertainty, effect size, sample size, and adverse cases.
 
-To test persistent learning, compare performance after accumulating experiences \(E_{1:k}\) against a controlled counterfactual with equivalent resources but without the retained method information:
+To test persistent learning, compare performance after accumulating experiences $E_{1:k}$ against a controlled counterfactual with equivalent resources but without the retained method information:
 
-\[
+$$
 \Delta_{\mathrm{persist}}(k)=
 \mathbb E_{t\sim D_{\mathrm{heldout}}}
 \left[U(M_{E_{1:k}},t)-U(M_{\mathrm{control},k},t)\right].
-\]
+$$
 
 The control MUST account for extra practice, test feedback, retrieval tokens, and compute; otherwise the effect cannot be attributed specifically to method persistence.
 

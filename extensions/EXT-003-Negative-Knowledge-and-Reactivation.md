@@ -173,11 +173,11 @@ The system lacks sufficient evidence to assert a positive claim. “Not validate
 
 A No Branch is a decision tuple:
 
-\[
+$$
 N = (b, C, r, E, A, \tau, \rho)
-\]
+$$
 
-where \(b\) is the candidate branch, \(C\) the applicable context, \(r\) the reason, \(E\) the supporting evidence, \(A\) the assumptions, \(\tau\) the review horizon or policy, and \(\rho\) the reactivation rule.
+where $b$ is the candidate branch, $C$ the applicable context, $r$ the reason, $E$ the supporting evidence, $A$ the assumptions, $\tau$ the review horizon or policy, and $\rho$ the reactivation rule.
 
 **Illustrative closure categories:**
 
@@ -206,14 +206,14 @@ Reactivation is a **new validation episode**, not a retrospective declaration th
 
 ### 8.1 Reactivation guard
 
-Let \(C_0\) denote the closure context, \(C_1\) the new context, and \(R\) a set of documented trigger predicates. A branch is *eligible* for reactivation only if:
+Let $C_0$ denote the closure context, $C_1$ the new context, and $R$ a set of documented trigger predicates. A branch is *eligible* for reactivation only if:
 
-\[
-\operatorname{Eligible}(b,C_1) =
-\operatorname{RelevantDelta}(C_0,C_1,R)
-\land \operatorname{AuthorizationOK}(b,C_1)
-\land \operatorname{EvidencePolicyOK}(b,C_1).
-\]
+$$
+\mathrm{Eligible}(b,C_1) =
+\mathrm{RelevantDelta}(C_0,C_1,R)
+\land \mathrm{AuthorizationOK}(b,C_1)
+\land \mathrm{EvidencePolicyOK}(b,C_1).
+$$
 
 Eligibility does not imply success. The candidate must still pass its own applicability, execution, and validation gates.
 
@@ -281,17 +281,17 @@ Promote only evidence-scoped negative rules; attach reactivation conditions and 
 
 CDE permits two important forms of evolution:
 
-\[
+$$
 P\text{ fixed},\quad S_t \rightarrow S_{t+1}
-\]
+$$
 
 and the more general:
 
-\[
+$$
 (P_t,S_t)\rightarrow(P_{t+1},S_{t+1}),
-\]
+$$
 
-where \(P_t\) represents the active problem/constraint specification and \(S_t\) the current state. A negative record created under \((P_t,S_t)\) must not be automatically applied to \((P_{t+1},S_{t+1})\).
+where $P_t$ represents the active problem/constraint specification and $S_t$ the current state. A negative record created under $(P_t,S_t)$ must not be automatically applied to $(P_{t+1},S_{t+1})$.
 
 **CDE integration rules:**
 
@@ -324,13 +324,13 @@ In Directional Method Transfer, successful patterns may act as conditional attra
 
 An illustrative ranking function is:
 
-\[
-\operatorname{Rank}(m\mid x)=
-\alpha\,\operatorname{SuccessEvidence}(m,x)
--\beta\,\operatorname{ScopedRisk}(m,x)
--\gamma\,\operatorname{UnresolvedResidual}(m,x)
--\lambda\,\operatorname{Cost}(m,x),
-\]
+$$
+\mathrm{Rank}(m\mid x)=
+\alpha\,\mathrm{SuccessEvidence}(m,x)
+-\beta\,\mathrm{ScopedRisk}(m,x)
+-\gamma\,\mathrm{UnresolvedResidual}(m,x)
+-\lambda\,\mathrm{Cost}(m,x),
+$$
 
 subject to hard feasibility and safety gates. The weights are research parameters, not calibrated constants. Historical failures should alter ranking only when their scope matches the candidate context.
 

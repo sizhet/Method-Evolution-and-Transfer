@@ -371,19 +371,19 @@ An LLM's self-rating is not an independent correctness oracle. Prefer executable
 
 ## 18. Measuring Persistent Method Learning Delta
 
-Define a future task stream \(T_1, \ldots, T_n\). Let \(S\) be a system and \(B\) a matched baseline. A task-level utility might combine validated success and resource cost:
+Define a future task stream $T_1, \ldots, T_n$. Let $S$ be a system and $B$ a matched baseline. A task-level utility might combine validated success and resource cost:
 
-\[
+$$
 U(S,T_i)=Q(S,T_i)-\lambda_c C(S,T_i)-\lambda_t L(S,T_i)-\lambda_r R(S,T_i),
-\]
+$$
 
-where \(Q\) measures externally validated quality, \(C\) compute or monetary cost, \(L\) latency, and \(R\) a prespecified risk or violation penalty. Coefficients must be declared before evaluation, not tuned to favor MET afterward.
+where $Q$ measures externally validated quality, $C$ compute or monetary cost, $L$ latency, and $R$ a prespecified risk or violation penalty. Coefficients must be declared before evaluation, not tuned to favor MET afterward.
 
 A *persistent method learning delta* can be estimated as:
 
-\[
+$$
 \Delta_{\mathrm{ML}} = \frac{1}{n}\sum_{i=1}^{n}\left[U(S_{\mathrm{MET}},T_i)-U(B,T_i)\right].
-\]
+$$
 
 This is an **evaluation definition**, not a prediction that the delta will be positive. Report the distribution of task-level differences, confidence intervals or suitable uncertainty estimates, failure rates, and sensitivity to cost weights. For sequential learning, ensure that both systems receive comparable opportunities to learn from earlier tasks.
 

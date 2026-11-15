@@ -312,17 +312,17 @@ A passing finite test suite establishes **scoped evidence**, not universal corre
 
 For a fixture that promises idempotent committed effects:
 
-\[
-\forall k,p:\quad \operatorname{CommittedEffects}(k,p)\leq 1
-\]
+$$
+\forall k,p:\quad \mathrm{CommittedEffects}(k,p)\leq 1
+$$
 
 within the declared scope, assuming the specified storage and external-effect guarantees.
 
 For job transitions:
 
-\[
+$$
 (s_t,s_{t+1})\in E_{\mathrm{allowed}}
-\]
+$$
 
 for every observed state transition.
 
@@ -382,12 +382,12 @@ Predefine sample sizes and success criteria before viewing held-out results. Use
 
 A useful primary estimand is:
 
-\[
+$$
 \Delta_{\mathrm{transfer}}
 =\mathbb{E}[Y_{\mathrm{MET}}-Y_{\mathrm{baseline}}]
-\]
+$$
 
-where \(Y\) is the pre-registered success measure on held-out tasks, under matched budgets and comparable information access.
+where $Y$ is the pre-registered success measure on held-out tasks, under matched budgets and comparable information access.
 
 **Persistent method learning** requires a further contrast: systems with accumulated, validated method experience versus otherwise equivalent systems without that accumulated experience, tested on later unseen tasks.
 

@@ -295,9 +295,9 @@ After evaluation, append evidence to a versioned Learning Ledger, update scoped 
 
 A possible illustrative ranking score is:
 
-\[
+$$
 Q(M,T)=w_r R_{\mathrm{role}}+w_s S_{\mathrm{structure}}+w_e E_{\mathrm{support}}+w_d D_{\mathrm{direction}}-w_g G_{\mathrm{gap}}-w_c C_{\mathrm{adapt}}-w_u U_{\mathrm{uncertainty}}.
-\]
+$$
 
 This is a **design sketch**, not a validated universal metric. Terms may have incompatible scales; weighting requires calibration and ablation. Hard safety or type constraints MUST NOT be converted into soft penalties unless the task policy explicitly permits tradeoffs. An implementation SHOULD expose per-feature contributions and alternative candidates.
 

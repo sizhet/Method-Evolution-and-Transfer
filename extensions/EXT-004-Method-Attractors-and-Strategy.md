@@ -156,22 +156,22 @@ Localization produces **candidate relevance**, not validated transfer. A method 
 
 ## 8. Directional Transfer Residual (DTR)
 
-For state or method context \(x\), attractor \(A\), and constraints \(C\), define a conceptual residual object:
+For state or method context $x$, attractor $A$, and constraints $C$, define a conceptual residual object:
 
-\[
+$$
 \mathcal{R}_{D}(x,A,C)=
 \bigl(\Delta_{\mathrm{structure}},\Delta_{\mathrm{prerequisite}},
 \Delta_{\mathrm{constraint}},\Delta_{\mathrm{uncertainty}},
 \Delta_{\mathrm{evidence}}\bigr).
-\]
+$$
 
 The components need not be commensurable. They can be sets, intervals, partial orders, or typed explanations rather than numbers. A scalar score is optional and application-specific:
 
-\[
+$$
 S(x,A\mid C)=w^\top\phi(x,A,C)-\lambda\,\mathrm{Risk}(x,A,C),
-\]
+$$
 
-where \(\phi\), \(w\), and risk measures are learned or specified **only with documented validation**. No default weights are asserted.
+where $\phi$, $w$, and risk measures are learned or specified **only with documented validation**. No default weights are asserted.
 
 ### 8.1 Residual decomposition
 
@@ -222,13 +222,13 @@ A proposal is not accepted merely because an LLM or scoring model supplied a per
 
 ## 11. CDE Search and Strategy Control
 
-Let \(P_t\) be the current constraint specification, \(S_t\) the state, \(M_t\) the method configuration, and \(E_t\) the evidence ledger. A generalized evolution step is:
+Let $P_t$ be the current constraint specification, $S_t$ the state, $M_t$ the method configuration, and $E_t$ the evidence ledger. A generalized evolution step is:
 
-\[
+$$
 (P_t,S_t,M_t,E_t)\rightarrow(P_{t+1},S_{t+1},M_{t+1},E_{t+1}).
-\]
+$$
 
-For a fixed-constraint task, \(P_{t+1}=P_t\). If constraints may evolve, changes MUST be separately authorized, versioned, and validated; the optimizer may not silently relax the problem to manufacture success.
+For a fixed-constraint task, $P_{t+1}=P_t$. If constraints may evolve, changes MUST be separately authorized, versioned, and validated; the optimizer may not silently relax the problem to manufacture success.
 
 **Suggested control loop:**
 

@@ -36,17 +36,17 @@ Success at one level does not establish the next. All empirical claims require S
 
 Let a scheduling instance be
 
-\[
+$$
 I=(J,R,T,L,C,A,D,\Omega,U),
-\]
+$$
 
-where \(J\) denotes jobs or passengers, \(R\) resources/vehicles, \(T\) time structure, \(L\) locations/travel-time model, \(C\) capacities, \(A\) availability and eligibility, \(D\) service deadlines/windows, \(\Omega\) scenario and uncertainty information, and \(U\) objective and priority policy.
+where $J$ denotes jobs or passengers, $R$ resources/vehicles, $T$ time structure, $L$ locations/travel-time model, $C$ capacities, $A$ availability and eligibility, $D$ service deadlines/windows, $\Omega$ scenario and uncertainty information, and $U$ objective and priority policy.
 
-A candidate schedule \(x\) must satisfy the **hard constraints** \(H_I(x)=\mathrm{true}\). Among feasible schedules, it minimizes or Pareto-optimizes a declared vector
+A candidate schedule $x$ must satisfy the **hard constraints** $H_I(x)=\mathrm{true}$. Among feasible schedules, it minimizes or Pareto-optimizes a declared vector
 
-\[
+$$
 F_I(x)=(N_{vehicles},\; total\_travel,\; max\_ride,\; lateness,\; cost,\; disruption).
-\]
+$$
 
 These objectives may conflict. A weighted sum is permitted only when weights and units are explicitly declared. Lexicographic priorities or Pareto comparisons are preferable when a safety or service requirement must not be traded away. Uncertainty is evaluated with specified scenarios or robust/chance constraints, never by silently assuming deterministic travel times.
 
@@ -130,13 +130,13 @@ These slices must not be conflated. A short execution trace is not automatically
 
 ## 7. Method Transfer Residual (MTR)
 
-For source method \(M_s\) and target instance family \(I_t\), define a typed residual
+For source method $M_s$ and target instance family $I_t$, define a typed residual
 
-\[
-\operatorname{MTR}(M_s,I_t)=(R_A,R_T,R_V,R_G),
-\]
+$$
+\mathrm{MTR}(M_s,I_t)=(R_A,R_T,R_V,R_G),
+$$
 
-where \(R_A\) is applicability residual, \(R_T\) transformation residual, \(R_V\) validation residual, and \(R_G\) governance/relay residual. The fourth field is a case-level extension for operational transfer and must be mapped explicitly into the canonical MTR contract.
+where $R_A$ is applicability residual, $R_T$ transformation residual, $R_V$ validation residual, and $R_G$ governance/relay residual. The fourth field is a case-level extension for operational transfer and must be mapped explicitly into the canonical MTR contract.
 
 | Residual | Example | Required response |
 |---|---|---|
@@ -165,10 +165,10 @@ A successful prior route can provide a **conditional attractor**: e.g., a small 
 
 Candidate ranking may use
 
-\[
-S(c)=\alpha\,\Delta\operatorname{Feasibility}(c)+\beta\,\Delta\operatorname{PriorityObjective}(c)
--\gamma\,\operatorname{ResidualRisk}(c)-\delta\,\operatorname{ComputeCost}(c),
-\]
+$$
+S(c)=\alpha\,\Delta\mathrm{Feasibility}(c)+\beta\,\Delta\mathrm{PriorityObjective}(c)
+-\gamma\,\mathrm{ResidualRisk}(c)-\delta\,\mathrm{ComputeCost}(c),
+$$
 
 subject to explicit ordering and **hard feasibility gates**. Coefficients are protocol-defined, not asserted universal constants. If feasibility is binary, the first term should be treated as a gate or lexicographic criterion rather than an arbitrary numerical reward.
 
@@ -178,11 +178,11 @@ Directional evidence must include counterexamples and domain qualifiers. An attr
 
 Represent a search node as
 
-\[
+$$
 q_t=(x_t,C_t,P_t,L_t),
-\]
+$$
 
-with current schedule \(x_t\), active constraints \(C_t\), method policy \(P_t\), and path ledger \(L_t\). An admissible delta may alter a route, assignment, time, method parameter, or—in a separately governed policy-evolution branch—the candidate-generation strategy.
+with current schedule $x_t$, active constraints $C_t$, method policy $P_t$, and path ledger $L_t$. An admissible delta may alter a route, assignment, time, method parameter, or—in a separately governed policy-evolution branch—the candidate-generation strategy.
 
 A proposed CDE loop:
 

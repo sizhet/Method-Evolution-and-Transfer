@@ -47,9 +47,9 @@ This specification proposes a typed, evidence-aware intermediate representation 
 
 An MTU can be conceptualized as:
 
-\[
+$$
 M = (ID, G, S, P, T, O, I, C, R, \Delta, E, V)
-\]
+$$
 
 where **ID** identifies the method; **G** is its goal; **S** is the state interface; **P** its preconditions; **T** its transformation or policy; **O** its outcome specification; **I** its invariants; **C** its constraints; **R** its relations; **Δ** its residual references; **E** its evidence; and **V** its version/provenance. This tuple is explanatory; the serialized contract below is normative for this proposal.
 

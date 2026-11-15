@@ -76,15 +76,15 @@ Let a task environment at episode `t` be represented by `E_t`, a method registry
 
 A conventional method-using system selects and executes a method from `R_t` to address `E_t`. An AME candidate additionally proposes an experiment and an update:
 
-\[
+$$
 (q_t, h_t, a_t) = C_t(E_t, R_t, L_t, B_t)
-\]
+$$
 
 where `q_t` is a learning question, `h_t` a method hypothesis, `a_t` a permitted experiment, and `B_t` an explicit resource and authority budget. A separate evaluation process yields evidence `z_t`. A guarded update operator may then produce:
 
-\[
+$$
 (R_{t+1}, L_{t+1}) = U(R_t, L_t, h_t, z_t; G_t)
-\]
+$$
 
 where `G_t` is the validation and governance contract. An update to `C_t` itself is a **higher-risk, separately gated** operation, not a default consequence of task success.
 
@@ -194,9 +194,9 @@ Candidate generation may use LLM reasoning, search, program synthesis, evolution
 
 CDE offers a possible implementation pattern for structured exploration. The state is not just a task state; it may include method definitions, constraints, evidence, and controller settings:
 
-\[
+$$
 S_t = (E_t, R_t, L_t, C_t, B_t)
-\]
+$$
 
 A proposed transition may update task state only, method structure, or—under stronger authorization—method-learning policy. CDE's generalized form permits co-evolution of state and constraints, but AME must not infer that arbitrary constraint relaxation is safe.
 
@@ -217,9 +217,9 @@ A Method Attractor is a conditional structural pattern associated with prior suc
 
 For a candidate method `m` in context `x`, a research scoring model might combine:
 
-\[
+$$
 J(m,x)=\alpha A(m,x)+\beta T(m,x)+\gamma I(m,x)-\delta K(m,x)-\eta U(m,x)
-\]
+$$
 
 where `A` is estimated applicability, `T` directional transfer promise, `I` expected information value, `K` cost, and `U` uncertainty or risk. The coefficients are empirical policy parameters, not universal constants. Scores should be calibrated against observed outcomes and accompanied by confidence intervals or uncertainty measures when possible.
 

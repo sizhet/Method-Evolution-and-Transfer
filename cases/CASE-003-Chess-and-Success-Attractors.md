@@ -82,23 +82,23 @@ The same visual pattern may be advantageous, neutral, or losing depending on tac
 
 Let a chess state be
 
-\[
+$$
 S_t=(B_t,\tau_t,C_t,E_t,H_t),
-\]
+$$
 
-where \(B_t\) is the piece placement, \(\tau_t\) is the side to move, \(C_t\) denotes castling rights, \(E_t\) the en-passant state, and \(H_t\) the history-dependent information relevant to repetition and move-count rules. A FEN string captures several, but not all, history-dependent facts needed for some adjudications. Experiments requiring repetition claims must preserve the necessary history.
+where $B_t$ is the piece placement, $\tau_t$ is the side to move, $C_t$ denotes castling rights, $E_t$ the en-passant state, and $H_t$ the history-dependent information relevant to repetition and move-count rules. A FEN string captures several, but not all, history-dependent facts needed for some adjudications. Experiments requiring repetition claims must preserve the necessary history.
 
-Let \(\mathcal{L}(S)\) be the legal moves and \(T(S,a)\) the rules-compliant transition.
+Let $\mathcal{L}(S)$ be the legal moves and $T(S,a)$ the rules-compliant transition.
 
 ### 3.2 Method Transfer Unit (MTU)
 
 A chess MTU is a conditional, reusable description of a plan, maneuver, tactical motif, or decision rule. Its minimum research fields are:
 
-\[
+$$
 M=(G,S,P,T,O,I,R,\Delta,E,V),
-\]
+$$
 
-where \(G\) is the goal, \(S\) the state interface, \(P\) preconditions, \(T\) the proposed transformation or policy, \(O\) expected outcomes, \(I\) invariants and constraints, \(R\) relations, \(\Delta\) residuals, \(E\) evidence, and \(V\) version/provenance.
+where $G$ is the goal, $S$ the state interface, $P$ preconditions, $T$ the proposed transformation or policy, $O$ expected outcomes, $I$ invariants and constraints, $R$ relations, $\Delta$ residuals, $E$ evidence, and $V$ version/provenance.
 
 The executable component may be a parameterized policy, a plan generator, a rule, a move sequence template, or a hybrid. An MTU is not required to be purely symbolic.
 
@@ -108,11 +108,11 @@ A **Method Attractor** is a set of desirable state or method properties associat
 
 An attractor specification may be written
 
-\[
+$$
 A=(\phi_A,\mathcal{C}_A,\mathcal{X}_A,\mathcal{E}_A),
-\]
+$$
 
-where \(\phi_A(S)\) measures or tests target properties, \(\mathcal{C}_A\) specifies applicability, \(\mathcal{X}_A\) lists exclusions and counterexamples, and \(\mathcal{E}_A\) records evidence.
+where $\phi_A(S)$ measures or tests target properties, $\mathcal{C}_A$ specifies applicability, $\mathcal{X}_A$ lists exclusions and counterexamples, and $\mathcal{E}_A$ records evidence.
 
 ### 3.4 Directional Transfer Residual (DTR)
 
@@ -187,18 +187,18 @@ A localization result should include: task/position ID, candidate MTU IDs and ve
 
 A provisional candidate score can be expressed as
 
-\[
+$$
 Q(S,a,A)=\alpha V(S')-\beta D(S',A)+\gamma F(S')-\delta C(a)-\eta U(S',A),
-\]
+$$
 
-where \(S'=T(S,a)\), \(V\) estimates position value, \(D\) is a structural residual, \(F\) measures future flexibility or reachability, \(C\) captures costs or risks, and \(U\) represents uncertainty. The formula is illustrative, not a validated universal chess evaluation function.
+where $S'=T(S,a)$, $V$ estimates position value, $D$ is a structural residual, $F$ measures future flexibility or reachability, $C$ captures costs or risks, and $U$ represents uncertainty. The formula is illustrative, not a validated universal chess evaluation function.
 
-Chess requires an adversarial extension. For example, at finite depth \(d\), the relevant quantity is based on legal alternating play, not solely the position after our move:
+Chess requires an adversarial extension. For example, at finite depth $d$, the relevant quantity is based on legal alternating play, not solely the position after our move:
 
-\[
+$$
 Q_d(S,a,A) \approx \min_{b\in\mathcal L(T(S,a))}
 \widehat{W}_{d-2}(T(T(S,a),b),A),
-\]
+$$
 
 for a maximizing player facing a minimizing opponent, with appropriate handling of perspective, terminal states, and search depth. Practical implementations may use alpha-beta, minimax, MCTS, or other search procedures. DMT contributes candidate ordering, plan priors, or features; it does not waive the need for opponent-aware analysis.
 
@@ -206,9 +206,9 @@ for a maximizing player facing a minimizing opponent, with appropriate handling 
 
 A strong plan may require temporary sacrifices, retreat, simplification, or loss of a superficially favorable feature. Therefore the system **must not** require
 
-\[
+$$
 D(S_{t+1},A)<D(S_t,A)
-\]
+$$
 
 at every move. Progress should be judged over a justified horizon, under constraints and adversarial responses. This is a central reason to integrate DMT with CDE-style multi-step candidate evolution rather than a greedy nearest-pattern heuristic.
 
@@ -222,11 +222,11 @@ Different strategic goals may conflict. A system may need to trade king safety, 
 
 Constrained Delta Evolution (CDE) can be investigated as a way to represent and govern candidate plan revisions:
 
-\[
+$$
 (P_t,S_t)\rightarrow(P_{t+1},S_{t+1}).
-\]
+$$
 
-Here \(P_t\) includes the active plan, applicable constraints, candidate attractor, and scoring assumptions. \(S_t\) is the board state or a simulated search state. A *delta* may alter the plan, change its decomposition, or update an applicability condition after a counterexample.
+Here $P_t$ includes the active plan, applicable constraints, candidate attractor, and scoring assumptions. $S_t$ is the board state or a simulated search state. A *delta* may alter the plan, change its decomposition, or update an applicability condition after a counterexample.
 
 A research implementation should record:
 
@@ -303,11 +303,11 @@ MET should distinguish three levels of evidence:
 
 The third is the strongest learning claim in this case. It requires a longitudinal or sequential evaluation in which learning updates from earlier tasks improve decisions on later, unseen tasks. Merely adding more annotated games to a retrieval corpus does not by itself establish the mechanism of improvement.
 
-A direction-selection policy might condition on \(S\), goal \(G\), candidate attractors \(A_i\), uncertainty \(U_i\), and resource budget \(B\):
+A direction-selection policy might condition on $S$, goal $G$, candidate attractors $A_i$, uncertainty $U_i$, and resource budget $B$:
 
-\[
+$$
 \pi_{\mathrm{dir}}(A_i\mid S,G,U,B).
-\]
+$$
 
 Its implementation could be a rule set, a learned model, a graph policy, or a hybrid. Comparisons should isolate the contribution of explicit MTU/DTR records from generic supervised or reinforcement learning.
 
