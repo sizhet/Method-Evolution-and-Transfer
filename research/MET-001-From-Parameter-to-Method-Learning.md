@@ -17,6 +17,14 @@ MET does **not** assert that parameter learning lacks methods, that explicit met
 
 **Keywords:** method learning; parameter learning; method transfer; structural intelligence; residual learning; skill abstraction; method localization; directional transfer; LLM; continual learning; verifiable adaptation; collective relay.
 
+---
+
+![Fig-001 — MET Grand Architecture](../figures/Fig-001-MET-Grand-Architecture.png)
+
+*Figure 001. Proposed MET architecture: conditional method representation, residual-aware localization, validation, and evidence-carrying relay.*
+
+---
+
 ## 1. Research Motivation
 
 ### 1.1 The missing engineering handle
@@ -62,6 +70,14 @@ This thesis is decomposed into five hypotheses:
 **H5 — Verified accumulation.** Persisting validated method changes and failures can improve future held-out performance, beyond the gains obtainable by simply increasing context length, test budgets, or search effort.
 
 None of these hypotheses is established by this document. Each requires operational definitions, baseline comparisons, and experiments. H5 is especially demanding: a running feedback loop is not evidence of cumulative learning unless its retained experience causally improves subsequent performance.
+
+---
+
+![Fig-002 — From Parameter to Method Learning](../figures/Fig-002-From-Parameter-to-Method-Learning.png)
+
+*Figure 002. Parameter learning and explicit method learning as complementary sources and carriers of procedural competence.*
+
+---
 
 ## 3. Method Transfer Units: What Is Being Learned?
 

@@ -69,6 +69,14 @@ where:
 
 This is a **conceptual schema**, not a claim that every transfer can be represented exactly by a finite tuple.
 
+---
+
+![Fig-004 — Method Transfer Residual](../figures/Fig-004-Method-Transfer-Residual.png)
+
+*Figure 004. The three residual classes governing conditional method transfer and evidence closure.*
+
+---
+
 ### 2.3 Residual versus error
 
 An error is a discrepancy relative to a specified output or prediction. A residual is broader: it can represent a missing precondition, an unverified invariant, an incompatible interface, a strategic obstacle, or a lack of trustworthy evidence. A residual may exist before any execution error occurs.

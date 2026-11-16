@@ -19,6 +19,12 @@ The paper develops candidate data contracts, algorithms, failure modes, directio
 
 ---
 
+![Fig-005 — Structural Method Localization](../figures/Fig-005-Structural-Method-Localization.png)
+
+*Figure 005. Structural method localization using typed relations, role alignment, and differential evidence.*
+
+---
+
 ## 1. Research Problem: Finding the Right Method and the Right Gap
 
 MET-001 proposes a structural route from implicit or explicit problem-solving experience to verifiable method learning. MET-002 defines method units and slicing; MET-003 defines the residual between an existing method and a new task. Together they imply a practical question: **how does a learner locate the most promising prior method and the smallest *meaningful* transfer gap without assuming that surface similarity is sufficient?**

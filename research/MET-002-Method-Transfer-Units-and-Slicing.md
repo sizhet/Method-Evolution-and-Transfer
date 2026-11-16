@@ -45,6 +45,14 @@ A **Method Transfer Unit (MTU)** is a versioned representation of a candidate re
 
 An MTU may reference executable code, a learned controller, a planning rule, a proof procedure, a human instruction, or a combination. **An MTU is not necessarily executable by itself**; when execution is unavailable, its representation must disclose that limitation.
 
+---
+
+![Fig-003 — Method Transfer Unit and Slicing](../figures/Fig-003-Method-Transfer-Unit-and-Slicing.png)
+
+*Figure 003. Proposed method-transfer-unit structure and three complementary slicing perspectives.*
+
+---
+
 ### 1.2 Method versus instance
 
 A particular robot rising from the floor at time $t$ is an execution instance. A parameterized recovery skill applicable to a defined family of initial poses is a candidate method. A general instruction such as “establish stable support before lifting the center of mass” is a higher-level method hypothesis. These objects differ in scope and evidentiary burden; they should not be conflated.

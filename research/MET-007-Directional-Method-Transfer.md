@@ -13,6 +13,13 @@ An intelligent agent often encounters a state it has never observed, yet possess
 
 **Keywords:** directional method transfer; method attractor; method transfer unit; directional residual; strategy learning; structural intelligence; CDE; chess; robot recovery; transfer validation; negative transfer; collective relay.
 
+
+---
+
+![Fig-006 — Directional Method Transfer](../figures/Fig-006-Directional-Method-Transfer.png)
+
+*Figure 006. Attractor-guided directional method transfer with contextual residuals and non-monotonic CDE search.*
+
 ---
 
 ## 1. Motivation: Acting When the Exact State Is Unfamiliar

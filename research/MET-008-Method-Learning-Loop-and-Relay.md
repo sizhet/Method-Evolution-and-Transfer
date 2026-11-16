@@ -13,8 +13,6 @@ Method Evolution and Transfer (MET) proposes a structural approach to **persiste
 
 **Keywords:** method learning loop; method transfer unit; method transfer residual; structural localization; directional method transfer; CDE; method ledger; independent validation; persistent learning; negative knowledge; collective Relay; reproducibility; method evolution.
 
----
-
 ## 1. The Integration Problem
 
 A method-learning system must do more than solve one problem well. It must determine **what was learned**, under which conditions it was learned, whether that experience can help on a different task, how the required changes can be located and tested, and how validated results can survive beyond the original interaction. This is an integration problem across representation, retrieval, execution, evidence, and governance.
@@ -49,6 +47,20 @@ This proposition is falsifiable. An explicit method registry may be redundant, c
 - An expanding registry is not proof of improved generalization.
 - A method-learning system need not expose or alter the LLM's internal parameters.
 - Consciousness, subjective experience, and open-ended RSI are not prerequisites for MET's first experiments.
+
+---
+
+![Fig-001 — MET Grand Architecture](../figures/Fig-001-MET-Grand-Architecture.png)
+
+*Figure 001. Proposed MET architecture: conditional method representation, residual-aware localization, validation, and evidence-carrying relay.*
+
+---
+
+![Fig-007 — Method Learning Loop](../figures/Fig-007-Method-Learning-Loop.png)
+
+*Figure 007. Evidence-gated method learning loop, including validation, persistence, and relay.*
+
+---
 
 ## 2. A Unified Object Model
 
@@ -337,6 +349,14 @@ The example is illustrative, **not** a validated SPEC-005 schema. The dedicated 
 At each interface, ask: What is asserted? Who or what asserted it? What evidence supports it? Under which conditions? What changed from the previous version? Which obligations remain unresolved? Can another agent reproduce the result without trusting the original narrator?
 
 ## 11. Collective Relay and Cross-Agent Transfer
+
+--
+
+![Fig-009 — Collective Method Relay](../figures/Fig-009-Collective-Method-Relay.png)
+
+*Figure 009. Evidence-carrying collective method relay with recipient-side validation and versioned feedback.*
+
+---
 
 Relay should transmit **portable learning evidence**, not merely persuasive descriptions. A useful package includes:
 

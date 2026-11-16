@@ -85,6 +85,12 @@ An LLM can be excellent at suggesting a test without being an acceptable oracle 
 
 ---
 
+![Fig-002 — From Parameter to Method Learning](../figures/Fig-002-From-Parameter-to-Method-Learning.png)
+
+*Figure 002. Parameter learning and explicit method learning as complementary sources and carriers of procedural competence.*
+
+---
+
 ## 4. Proposed Hybrid Architecture
 
 ```text

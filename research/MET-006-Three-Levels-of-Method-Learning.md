@@ -15,6 +15,12 @@ Method learning is not a single capability. An agent may reuse and adapt an esta
 
 ---
 
+![Fig-010 — Three Levels of Method Learning](../figures/Fig-010-Three-Levels-of-Method-Learning.png)
+
+*Figure 010. Three proposed levels of method learning: compositional, exploratory, and autonomous evolution.*
+
+---
+
 ## 1. Motivation: Different Kinds of “Learning a Method”
 
 A system can produce a successful answer without learning a reusable method. It can also store a successful trace without demonstrating that the trace generalizes. Conversely, an agent may develop a robust new procedure while updating neural-network parameters, symbolic rules, or both. MET therefore distinguishes **task success**, **method acquisition**, **method transfer**, and **improvement in the process of method acquisition**.
