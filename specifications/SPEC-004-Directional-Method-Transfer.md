@@ -14,6 +14,14 @@
 
 Directional Method Transfer (DMT) is a proposed MET mechanism for choosing, adapting, and revising method-search directions when a new task lacks an exact precedent. DMT treats previously validated successful methods and structural patterns as *conditional reference regions*—Method Attractors—rather than templates to be copied literally. It defines interfaces for representing attractors, measuring directional transfer residuals, proposing candidate transformations, evaluating reachability and risk, searching non-monotonic paths, recording counterevidence, and handing candidates to independent validation. This specification establishes conceptual data contracts, mandatory safeguards, lifecycle rules, candidate conformance tests, and a staged evaluation protocol. It does **not** claim a validated universal algorithm or superiority over established planning, reinforcement learning, heuristic search, case-based reasoning, or program synthesis.
 
+---
+
+![Fig-006 — Directional Method Transfer](../figures/Fig-006-Directional-Method-Transfer.png)
+
+*Figure 006. Attractor-guided directional method transfer with contextual residuals and non-monotonic CDE search.*
+
+---
+
 ## 1. Scope and normative vocabulary
 
 This document specifies the DMT layer that connects MTU representations (SPEC-001), transfer residuals (SPEC-002), and method relation/localization structures (SPEC-003) to search, execution, validation, and persistent learning (SPEC-005/006). The words **MUST**, **MUST NOT**, **SHOULD**, and **MAY** express proposed normative requirements for a future conforming implementation; they do not imply an implemented standard.

@@ -22,6 +22,12 @@ The central research question is whether explicit method representations can yie
 
 ---
 
+![Fig-002 — From Parameter to Method Learning](../figures/Fig-002-From-Parameter-to-Method-Learning.png)
+
+*Figure 002. Parameter learning and explicit method learning as complementary sources and carriers of procedural competence.*
+
+---
+
 ## 1. Purpose and Position in MET
 
 MET's core program distinguishes parameter adaptation from the acquisition, revision, selection, and transfer of reusable methods. This distinction is analytical rather than exclusive. A trained model can express a method in parameters; a structured method can itself invoke a neural policy; and a hybrid system may update both.

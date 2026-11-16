@@ -15,6 +15,12 @@ This specification defines a traceable, evidence-gated **Method Learning Loop (M
 
 ---
 
+![Fig-007 — Method Learning Loop](../figures/Fig-007-Method-Learning-Loop.png)
+
+*Figure 007. Evidence-gated method learning loop, including validation, persistence, and relay.*
+
+---
+
 ## 1. Purpose and Scope
 
 ### 1.1 Purpose

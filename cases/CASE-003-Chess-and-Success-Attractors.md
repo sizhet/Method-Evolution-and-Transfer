@@ -18,6 +18,13 @@ This case specifies how to represent chess-oriented Method Transfer Units (MTUs)
 
 **Keywords:** Method Evolution and Transfer; Directional Method Transfer; Method Attractor; Chess; Strategy Learning; Structural Method Localization; Method Transfer Residual; CDE; Negative Knowledge; Relay.
 
+
+---
+
+![Fig-006 — Directional Method Transfer](../figures/Fig-006-Directional-Method-Transfer.png)
+
+*Figure 006. Attractor-guided directional method transfer with contextual residuals and non-monotonic CDE search.*
+
 ---
 
 ## 1. Research question and scope

@@ -21,6 +21,12 @@ We formulate source and target Method Transfer Units (MTUs), distinguish applica
 
 ---
 
+![Fig-004 — Method Transfer Residual](../figures/Fig-004-Method-Transfer-Residual.png)
+
+*Figure 004. The three residual classes governing conditional method transfer and evidence closure.*
+
+---
+
 ## 1. Research Question and Scope
 
 **Primary question:** Given a previously verified procedure for solving a simply supported beam, can a system recognize the invariant governing physics, identify the changed boundary and support constraints, construct an appropriate cantilever solution method, independently validate it, and preserve the transferable knowledge for subsequent unseen beam problems?

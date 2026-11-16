@@ -9,6 +9,14 @@
 
 This specification proposes a typed, evidence-aware intermediate representation for a **Method Transfer Unit (MTU)**: a bounded, reusable description of how an agent pursues a goal under stated conditions. MTU-IR separates a method's identity, applicability, transformation, state/constraint interfaces, outcomes, relations, residuals, and evidence. It supports procedural code, parameterized policies, demonstrations, control skills, and composite strategies without assuming that all methods are executable programs. The specification prioritizes explicit uncertainty, independent validation, versioned provenance, and safe transfer. It does **not** establish that representing a method improves learning; that claim requires controlled experiments.
 
+---
+
+![Fig-003 — Method Transfer Unit and Slicing](../figures/Fig-003-Method-Transfer-Unit-and-Slicing.png)
+
+*Figure 003. Proposed method-transfer-unit structure and three complementary slicing perspectives.*
+
+---
+
 ## 1. Scope and non-goals
 
 ### 1.1 Goals

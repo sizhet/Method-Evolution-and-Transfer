@@ -11,6 +11,14 @@
 
 This case investigates how a robot can acquire, segment, validate, preserve, and transfer recovery methods, using the transition from a fallen posture to stable standing as a tractable study of **Method Evolution and Transfer (MET)**. Two complementary starting strategies are contrasted: (A) human-programmed or demonstrated motions refined through iteration, and (B) exploratory action learning that records failures, conditional dead ends, recoverability, and emerging skills. The central proposal is not that failure logging alone teaches a robot to stand, nor that explicit method units replace parameterized controllers. Instead, the case tests whether **Method Transfer Units (MTUs)**, **Method Transfer Residuals (MTRs)**, execution/state/learning slices, and a verifiable learning ledger can improve reuse and transfer beyond strong control and reinforcement-learning baselines. We distinguish controlled-invariant safe sets from finite-horizon recoverability regions; introduce evidence-scoped No Branch records and reactivation; and specify simulation-first experiments, metrics, controls, and falsification criteria. All outcomes are hypotheses until independently tested.
 
+---
+
+![Fig-008 — Negative Knowledge and Reactivation](../figures/Fig-008-Negative-Knowledge-and-Reactivation.png)
+
+*Figure 008. Scoped negative knowledge and evidence-controlled reactivation of previously closed branches.*
+
+---
+
 ## 1. Research Question and Scope
 
 **Primary question:** Can explicit, evidence-backed recovery methods improve adaptation to unseen initial poses, perturbations, morphologies, or constraints, after accounting for training, retrieval, validation, and execution cost?

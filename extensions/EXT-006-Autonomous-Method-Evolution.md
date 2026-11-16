@@ -10,6 +10,12 @@
 
 ---
 
+![Fig-010 — Three Levels of Method Learning](../figures/Fig-010-Three-Levels-of-Method-Learning.png)
+
+*Figure 010. Three proposed levels of method learning: compositional, exploratory, and autonomous evolution.*
+
+---
+
 ## 1. Executive Summary
 
 Autonomous Method Evolution (AME) is the proposed upper research frontier of MET. The earlier MET components define a method as an inspectable, conditional transformation; represent method-transfer residuals; localize transferable structures; use directional evidence to explore alternatives; and validate method learning through independent evaluation and persistent records. AME asks what changes when a bounded agent can also select its learning questions, generate or restructure candidate methods, schedule experiments, interpret counterexamples, and propose changes to its own method-selection and learning policies.

@@ -16,6 +16,14 @@ A successful method is often useful beyond the exact state in which it succeeded
 
 **Keywords:** method learning; method attractor; strategy; directional transfer; structural intelligence; constrained delta evolution; chess; planning; negative knowledge; relay.
 
+---
+
+![Fig-006 — Directional Method Transfer](../figures/Fig-006-Directional-Method-Transfer.png)
+
+*Figure 006. Attractor-guided directional method transfer with contextual residuals and non-monotonic CDE search.*
+
+---
+
 ## 1. Research Question and Scope
 
 **Primary question:** Can conditional representations of successful structural patterns guide the discovery, adaptation, and selection of methods in previously unseen states, and can the guidance itself become a transferable, testable strategy?

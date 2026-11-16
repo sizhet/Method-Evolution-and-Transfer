@@ -16,6 +16,12 @@ A method repository becomes useful for transfer only when its methods can be **l
 
 ---
 
+![Fig-005 — Structural Method Localization](../figures/Fig-005-Structural-Method-Localization.png)
+
+*Figure 005. Structural method localization using typed relations, role alignment, and differential evidence.*
+
+---
+
 ## 1. Scope and design boundaries
 
 ### 1.1 In scope

@@ -17,6 +17,14 @@ The specification separates **structural conformance**, **execution correctness*
 
 **Normative-language note:** MUST, SHOULD, MAY, and MUST NOT denote proposed conformance obligations within this research specification. They do not imply an external standards body's approval.
 
+---
+
+![Fig-007 — Method Learning Loop](../figures/Fig-007-Method-Learning-Loop.png)
+
+*Figure 007. Evidence-gated method learning loop, including validation, persistence, and relay.*
+
+---
+
 ## 1. Purpose and research boundary
 
 ### 1.1 The central verification problem

@@ -16,6 +16,12 @@ A previously successful method does not automatically transfer to a new task. It
 
 ---
 
+![Fig-004 — Method Transfer Residual](../figures/Fig-004-Method-Transfer-Residual.png)
+
+*Figure 004. The three residual classes governing conditional method transfer and evidence closure.*
+
+---
+
 ## 1. Scope and non-goals
 
 ### 1.1 In scope

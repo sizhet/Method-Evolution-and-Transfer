@@ -14,6 +14,12 @@ Method learning must retain more than successful procedures. Failed attempts, co
 
 ---
 
+![Fig-008 — Negative Knowledge and Reactivation](../figures/Fig-008-Negative-Knowledge-and-Reactivation.png)
+
+*Figure 008. Scoped negative knowledge and evidence-controlled reactivation of previously closed branches.*
+
+---
+
 ## 1. Research Question and Scope
 
 **Primary question:** Can a learning system preserve context-bound failure knowledge and later reactivate previously excluded methods when the relevant conditions change, thereby improving transfer efficiency and reliability over strong memory and search baselines?

@@ -10,6 +10,20 @@
 
 Scheduling is a useful stress test for method learning because apparently similar instances may differ in hard feasibility constraints, operational objectives, information availability, and the agents that must execute a plan. This case proposes a verifiable method-transfer and relay workflow across vehicle routing, school transportation, workforce assignment, and dynamic dispatch. The central research question is whether a structured method record—rather than merely a stored solution—can be localized, adapted, validated, and relayed to a new problem or decision-making agent with measurable benefits under controlled budgets. We specify Method Transfer Units (MTUs), Method Transfer Residuals (MTRs), structural localization, directional adaptation, Constrained Delta Evolution (CDE) search, independent validation, learning ledgers, and relay packages. All scenarios and measurements below are **proposed experiments**, not completed demonstrations.
 
+---
+
+![Fig-008 — Negative Knowledge and Reactivation](../figures/Fig-008-Negative-Knowledge-and-Reactivation.png)
+
+*Figure 008. Scoped negative knowledge and evidence-controlled reactivation of previously closed branches.*
+
+--
+
+![Fig-009 — Collective Method Relay](../figures/Fig-009-Collective-Method-Relay.png)
+
+*Figure 009. Evidence-carrying collective method relay with recipient-side validation and versioned feedback.*
+
+---
+
 ## 1. Scope and claims
 
 This case studies **method relay**, not the unqualified claim that one scheduling algorithm generalizes universally. A method is a conditional procedure with preconditions, transformations, invariants, and validation evidence. A schedule is an instance-specific output. Relay is the evidence-preserving transfer of a method to another task or agent, including adaptation and revalidation.

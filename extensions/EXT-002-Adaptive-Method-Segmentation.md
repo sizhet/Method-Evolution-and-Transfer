@@ -18,6 +18,12 @@ AMS is not claimed to discover an objectively unique or universally optimal deco
 
 ---
 
+![Fig-003 — Method Transfer Unit and Slicing](../figures/Fig-003-Method-Transfer-Unit-and-Slicing.png)
+
+*Figure 003. Proposed method-transfer-unit structure and three complementary slicing perspectives.*
+
+---
+
 ## 1. Research question and scope
 
 **Primary question:** When should a method be treated as one unit, divided into smaller units, or combined with adjacent units, and how can those choices be justified by observable transfer evidence?

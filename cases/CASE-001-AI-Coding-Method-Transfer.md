@@ -15,6 +15,14 @@ This case proposes an experimentally tractable entry point for **Method Evolutio
 
 The reference scenario migrates a synchronous request handler into an asynchronous, cancellable, idempotent workflow. It is deliberately small enough to test independently and rich enough to expose applicability, transformation, and validation residuals. The case specifies task families, method artifacts, a minimal transfer loop, test oracles, matched-budget baselines, ablations, negative-transfer controls, and reproducibility requirements. **No empirical advantage is claimed in this document.**
 
+---
+
+![Fig-005 — Structural Method Localization](../figures/Fig-005-Structural-Method-Localization.png)
+
+*Figure 005. Structural method localization using typed relations, role alignment, and differential evidence.*
+
+---
+
 ## 1. Why AI coding is the first MET case
 
 AI coding is a useful first domain because requirements can often be expressed as contracts, implementation artifacts can be inspected, and correctness can be partially evaluated with executable tests. Prior solutions and method adaptations are also naturally versioned. Unlike an open-ended robotics or scientific-discovery task, a bounded API migration does not require a novel sensorimotor controller or uncertain physical oracle.

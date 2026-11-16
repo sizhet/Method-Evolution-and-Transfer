@@ -12,6 +12,14 @@
 
 Collective Method Relay (CMR) investigates whether independently operating agents can accumulate, evaluate, adapt, and transmit **methods** rather than only task outputs, natural-language advice, or model parameters. A successful task solution may be useful to its producer but insufficient for a recipient facing different interfaces, constraints, resources, or objectives. A transferable method needs a conditional specification, provenance, executable or operational content, explicit residuals, validation evidence, and a recipient-side acceptance process. This extension proposes a structured relay protocol built around Method Transfer Units (MTUs), Method Transfer Residuals (MTRs), Method Relation Graphs (MRGs), Learning Ledgers, and scoped negative knowledge. It treats relay as a potentially productive *learning event* whose benefit must be demonstrated on held-out recipient tasks against strong communication and memory baselines. The proposal includes agent roles, message contracts, trust boundaries, versioning and reconciliation, conflict handling, safety constraints, failure and reactivation semantics, experimental designs, conformance requirements, and open research questions. Its central hypothesis is conditional: **explicitly validated method relay may improve the efficiency and reliability of learning across agents when the costs of representation, communication, verification, and adaptation are justified by subsequent reuse**.
 
+---
+
+![Fig-009 — Collective Method Relay](../figures/Fig-009-Collective-Method-Relay.png)
+
+*Figure 009. Evidence-carrying collective method relay with recipient-side validation and versioned feedback.*
+
+---
+
 ## 1. Motivation and Research Boundary
 
 Multi-agent systems commonly exchange messages, plans, retrieved documents, intermediate outputs, or final answers. These exchanges are not necessarily *method learning*. An agent may receive an excellent answer yet remain unable to reproduce its underlying reasoning procedure under changed conditions. Conversely, an agent may inherit a method that works only under assumptions absent from its own environment.
