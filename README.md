@@ -327,7 +327,7 @@ The tree is a **target layout**, not an assertion that all listed support files 
 **Version:** v0.1.0 (research draft)  
 **License:** Apache-2.0
 
-A DOI should be added **only after** a real archival release assigns one. No DOI is claimed here.
+DOI: 10.5281/zenodo.24732876
 
 Contributions, independent replications, critiques, and negative results are welcome. When reporting an implementation, specify which proposed contracts it actually satisfies and which remain unimplemented.
 
