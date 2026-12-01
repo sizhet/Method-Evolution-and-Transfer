@@ -265,18 +265,18 @@ Please distinguish **proposal**, **implemented artifact**, **observed result**, 
 ```text
 README.md                         Full project introduction
 START-HERE.md                     This quick-start guide
-CONTENTS.md                       Document navigation (planned companion)
-GLOSSARY.md                       Terminology (planned companion)
-FIGURE-INDEX.md                   Figure navigation (planned companion)
+CONTENTS.md                       Document navigation
+GLOSSARY.md                       Terminology
+FIGURE-INDEX.md                   Figure navigation
 research/                         8 research papers
 specifications/                   6 proposed engineering specifications
 cases/                            5 proposed case studies
 extensions/                       6 research extensions
 figures/                          10 conceptual architecture figures
-TESTABLE-HYPOTHESES.md            Planned cross-document hypothesis index
-VALIDATION-ROADMAP.md             Planned research validation roadmap
-CLAIMS-AND-EVIDENCE.md            Planned claims/evidence register
-BASELINES-AND-RELATED-WORK.md     Planned baseline and literature guide
+TESTABLE-HYPOTHESES.md            cross-document hypothesis index
+VALIDATION-ROADMAP.md             research validation roadmap
+CLAIMS-AND-EVIDENCE.md            claims/evidence register
+BASELINES-AND-RELATED-WORK.md     baseline and literature guide
 ```
 
 The document names in this guide describe the intended v0.1.0 repository layout. Some companion navigation and release files may still be under preparation; a link is not evidence that a file has already been published.

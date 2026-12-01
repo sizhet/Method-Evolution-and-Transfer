@@ -6,7 +6,7 @@
 **Status:** Research framework and proposed specifications; experimental validation remains open  
 **Date:** 2026-11-15
 
-> **Navigation principle:** This index distinguishes completed research manuscripts and figures from planned repository-support files. A documented hypothesis, proposed specification, or case-study design is not an experimentally established result.
+> **Navigation principle:** This index distinguishes completed research manuscripts and figures from repository-support files. A documented hypothesis, proposed specification, or case-study design is not an experimentally established result.
 
 ---
 
@@ -17,8 +17,8 @@
 | [README.md](README.md) | Overview, research position, architecture, and full project orientation |
 | [START-HERE.md](START-HERE.md) | Fast introduction, core concepts, examples, and audience-specific reading routes |
 | **CONTENTS.md** | Complete repository map and cross-reference index (this file) |
-| [GLOSSARY.md](GLOSSARY.md) | *Planned*: terminology, acronyms, and distinctions |
-| [FIGURE-INDEX.md](FIGURE-INDEX.md) | *Planned*: figure captions, placement, and references |
+| [GLOSSARY.md](GLOSSARY.md) | Terminology, acronyms, and distinctions |
+| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Figure captions, placement, and references |
 
 **Core question:** Can selected implicit or demonstrated capabilities be represented as conditional, inspectable, reusable methods—and can their validated transfer improve future learning beyond strong alternatives?
 

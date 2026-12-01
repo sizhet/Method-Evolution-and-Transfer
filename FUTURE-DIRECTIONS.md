@@ -370,7 +370,7 @@ A useful Relay contribution can be a falsification, a simplified schema, or an e
 - [`extensions/EXT-005-Collective-Method-Relay.md`](extensions/EXT-005-Collective-Method-Relay.md) — cross-agent transfer.
 - [`extensions/EXT-006-Autonomous-Method-Evolution.md`](extensions/EXT-006-Autonomous-Method-Evolution.md) — long-horizon autonomy hypothesis.
 
-Additional companion files planned for the repository include `OPEN-QUESTIONS.md`, `TESTABLE-HYPOTHESES.md`, `VALIDATION-ROADMAP.md`, `CLAIMS-AND-EVIDENCE.md`, and `BASELINES-AND-RELATED-WORK.md`. These should become the authoritative locations for detailed question registries, experimental protocols, evidence status, and baseline comparisons.
+Additional companion files include `OPEN-QUESTIONS.md`, `TESTABLE-HYPOTHESES.md`, `VALIDATION-ROADMAP.md`, `CLAIMS-AND-EVIDENCE.md`, and `BASELINES-AND-RELATED-WORK.md`. These should become the authoritative locations for detailed question registries, experimental protocols, evidence status, and baseline comparisons.
 
 ---
 
