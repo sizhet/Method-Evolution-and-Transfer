@@ -135,7 +135,7 @@ A recorded unresolved assumption, risk, counterexample, or validation gap retain
 ### Structural Method Localization
 Identification of relevant methods, components, dependencies, and transfer boundaries within a structured knowledge or execution space. Retrieval rank is not a proof of applicability. **See:** [MET-004](research/MET-004-Structural-Method-Localization.md) and [SPEC-003](specifications/SPEC-003-Method-Relation-and-Localization.md).
 
-### Universal Topological Network (UTN)
+### Universal Type and Name (UTN)
 A related structural framework used in MET to represent or align task, role, dependency, or semantic relationships. Here UTN is an *interface to the broader SI research program*, not a claim of universal formal coverage.
 
 ### Method Relation Graph (MRG)
@@ -391,7 +391,7 @@ These are **research levels**, not a universal taxonomy of intelligence or a cla
 | **MTU-IR** | Method Transfer Unit Intermediate Representation | [SPEC-001](specifications/SPEC-001-Method-Transfer-Unit-IR.md) |
 | **MTR** | Method Transfer Residual | [SPEC-002](specifications/SPEC-002-Method-Transfer-Residual.md) |
 | **MRG** | Method Relation Graph | [SPEC-003](specifications/SPEC-003-Method-Relation-and-Localization.md) |
-| **UTN** | Universal Topological Network | [MET-004](research/MET-004-Structural-Method-Localization.md) |
+| **UTN** | Universal Type and Name | [MET-004](research/MET-004-Structural-Method-Localization.md) |
 | **DMT** | Directional Method Transfer | [SPEC-004](specifications/SPEC-004-Directional-Method-Transfer.md) |
 | **DTR** | Directional Transfer Residual | [MET-007](research/MET-007-Directional-Method-Transfer.md) |
 | **CDE** | Constrained Delta Evolution | [MET-007](research/MET-007-Directional-Method-Transfer.md) |
