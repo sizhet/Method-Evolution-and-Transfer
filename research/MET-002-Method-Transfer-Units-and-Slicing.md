@@ -477,11 +477,11 @@ This paper proposes MTUs and three complementary slices: **execution**, **state�
 ### Series Cross-References
 
 - **MET-001:** From Parameter Learning to Method Learning — framing, boundaries, and program-level hypotheses.
-- **MET-003 (planned):** Method Transfer Residual — taxonomy and bridging logic.
-- **MET-004 (planned):** Structural Method Localization — UTN, MRG, Calling Graph, differential trees.
-- **MET-005 (planned):** LLM and Implicit Method Intelligence — extraction, proposal, and independent verification.
-- **MET-007 (planned):** Directional Method Transfer — success patterns and strategic search.
-- **SPEC-001 (planned):** Normative MTU IR schema and conformance examples.
-- **SPEC-006 (planned):** Validation and Conformance — evidence levels and baseline protocols.
+- **MET-003:** Method Transfer Residual — taxonomy and bridging logic.
+- **MET-004:** Structural Method Localization — UTN, MRG, Calling Graph, differential trees.
+- **MET-005:** LLM and Implicit Method Intelligence — extraction, proposal, and independent verification.
+- **MET-007:** Directional Method Transfer — success patterns and strategic search.
+- **SPEC-001:** Normative MTU IR schema and conformance examples.
+- **SPEC-006:** Validation and Conformance — evidence levels and baseline protocols.
 
 **Research note:** This document is a specification-oriented proposal for a research Relay Piece, not a claim of deployed or independently validated AI method-learning capability.

@@ -325,7 +325,7 @@ The tree is a **target layout**, not an assertion that all listed support files 
 **Authors:** Sizhe Tan & GPT-Obot  
 **Project:** *MET — Method Evolution and Transfer*  
 **Version:** v0.1.0 (research draft)  
-**License:** Apache-2.0 (planned repository license; confirm the actual `LICENSE` file before release)
+**License:** Apache-2.0
 
 A DOI should be added **only after** a real archival release assigns one. No DOI is claimed here.
 

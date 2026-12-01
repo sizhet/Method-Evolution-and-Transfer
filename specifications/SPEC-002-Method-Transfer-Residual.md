@@ -4,7 +4,7 @@
 **Release:** v0.1.0 Research Relay Piece  
 **Status:** Proposed specification; not an implemented or certified standard  
 **Specification ID:** MET-SPEC-002  
-**Dependencies:** MET-003; SPEC-001 (MTU-IR); planned SPEC-003, SPEC-005, SPEC-006  
+**Dependencies:** MET-003; SPEC-001 (MTU-IR); SPEC-003, SPEC-005, SPEC-006  
 **Authors:** Sizhe Tan & GPT-Obot  
 **License:** Apache-2.0 (intended repository license)
 

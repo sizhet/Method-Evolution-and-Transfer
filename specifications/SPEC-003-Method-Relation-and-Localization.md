@@ -4,7 +4,7 @@
 **Release:** v0.1.0 Research Relay Piece  
 **Status:** Proposed specification; neither implemented nor certified  
 **Specification ID:** MET-SPEC-003  
-**Dependencies:** MET-002, MET-003, MET-004, MET-007, MET-008; SPEC-001 (MTU-IR); SPEC-002 (MTR); planned SPEC-004, SPEC-005, SPEC-006  
+**Dependencies:** MET-002, MET-003, MET-004, MET-007, MET-008; SPEC-001 (MTU-IR); SPEC-002 (MTR); SPEC-004, SPEC-005, SPEC-006  
 **Authors:** Sizhe Tan & GPT-Obot  
 **License:** Apache-2.0 (intended repository license)
 
@@ -328,7 +328,7 @@ Let `A` denote a conditional success region and `s` a current state. A direction
 - success in one environment transfers to another without adaptation;
 - an opponent or environment will cooperate with the proposed direction.
 
-For adversarial games, search SHOULD account for opponent responses. For robotics, feasibility SHOULD account for dynamics, contacts, and safety. For scheduling, it SHOULD account for resource constraints and downstream coupling. Detailed directional contracts belong to planned SPEC-004.
+For adversarial games, search SHOULD account for opponent responses. For robotics, feasibility SHOULD account for dynamics, contacts, and safety. For scheduling, it SHOULD account for resource constraints and downstream coupling. Detailed directional contracts belong to SPEC-004.
 
 ## 12. Residual-first integration with SPEC-002
 
@@ -556,9 +556,9 @@ Profiles are cumulative research targets, not implemented product tiers. The sys
 - **MET-004:** conceptual foundations for structural method localization.
 - **MET-005:** LLM as a proposal/analysis resource, not independent validation authority.
 - **MET-006:** compositional, exploratory, and autonomous learning profiles.
-- **MET-007 / planned SPEC-004:** directional targets, strategy scoring, and non-monotonic search.
-- **MET-008 / planned SPEC-005:** learning ledger, validation loop, consolidation, and Relay.
-- **Planned SPEC-006:** conformance and empirical validation procedures.
+- **MET-007 / SPEC-004:** directional targets, strategy scoring, and non-monotonic search.
+- **MET-008 / SPEC-005:** learning ledger, validation loop, consolidation, and Relay.
+- **SPEC-006:** conformance and empirical validation procedures.
 
 The references to UTN, Calling Graph, Differential Trees, CDE, SIF, OCSRE, AQSI, SSICR, and UIERU identify **research integration opportunities**, not established interoperability or completed runtime integration.
 

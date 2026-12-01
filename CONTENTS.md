@@ -31,26 +31,26 @@ MET/
 ├── README.md
 ├── START-HERE.md
 ├── CONTENTS.md
-├── GLOSSARY.md                         [planned]
-├── FIGURE-INDEX.md                     [planned]
-├── FUTURE-DIRECTIONS.md                [planned]
-├── OPEN-QUESTIONS.md                   [planned]
-├── TESTABLE-HYPOTHESES.md              [planned]
-├── VALIDATION-ROADMAP.md               [planned]
-├── CLAIMS-AND-EVIDENCE.md              [planned]
-├── BASELINES-AND-RELATED-WORK.md       [planned]
-├── CHANGELOG.md                        [planned]
-├── LICENSE                             [planned: Apache-2.0]
-├── CITATION.cff                        [planned]
-├── .zenodo.json                        [planned]
+├── GLOSSARY.md                         
+├── FIGURE-INDEX.md                     
+├── FUTURE-DIRECTIONS.md                
+├── OPEN-QUESTIONS.md                   
+├── TESTABLE-HYPOTHESES.md              
+├── VALIDATION-ROADMAP.md               
+├── CLAIMS-AND-EVIDENCE.md              
+├── BASELINES-AND-RELATED-WORK.md       
+├── CHANGELOG.md                        
+├── LICENSE                             [Apache-2.0]
+├── CITATION.cff                        
+├── .zenodo.json                        
 ├── research/                           [8 research manuscripts]
 ├── specifications/                     [6 proposed specifications]
 ├── cases/                              [5 research case designs]
 ├── extensions/                         [6 research extensions]
 ├── figures/                            [10 conceptual diagrams]
-├── GitHub-Release-Notes-v0.1.0.md      [planned]
-├── ResearchGate-Description.txt        [planned]
-└── MET-v0.1.0-ResearchGate-Overview.pdf [planned]
+├── GitHub-Release-Notes-v0.1.0.md      
+├── ResearchGate-Description.txt        
+└── MET-v0.1.0-ResearchGate-Overview.pdf 
 ```
 
 The 25 core texts and 10 diagrams have been drafted. The status of any future experimental implementation, test execution, benchmark, or third-party replication must be reported separately.

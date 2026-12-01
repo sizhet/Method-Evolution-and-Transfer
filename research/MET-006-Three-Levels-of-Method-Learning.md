@@ -436,7 +436,7 @@ Progression between phases is **evidence-gated**, not calendar-gated. A failed e
 - **MET-007:** directional method transfer and success-pattern guidance.
 - **MET-008:** learning loop, persistent evidence, and collective relay.
 
-Related normative documents are planned as `SPEC-001` through `SPEC-006`; cases and extensions should refer to those contracts rather than silently inventing incompatible definitions.
+Related normative documents are `SPEC-001` through `SPEC-006`; cases and extensions should refer to those contracts rather than silently inventing incompatible definitions.
 
 ## 22. Open Questions and Explicit Leftovers
 

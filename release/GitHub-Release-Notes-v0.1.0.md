@@ -57,7 +57,7 @@ The cases illustrate proposed mechanisms and independent acceptance criteria; th
 
 ### Diagrams — 10
 
-The `figures/` directory is planned to include `Fig-001` through `Fig-010`, covering the grand architecture, parameter-to-method distinction, MTU slicing, residuals, localization, directional transfer, learning loop, negative knowledge/reactivation, collective relay, and the three levels of method learning. Verify all referenced PNGs and their file sizes in the actual repository before tagging.
+The `figures/` directory includes `Fig-001` through `Fig-010`, covering the grand architecture, parameter-to-method distinction, MTU slicing, residuals, localization, directional transfer, learning loop, negative knowledge/reactivation, collective relay, and the three levels of method learning. Verify all referenced PNGs and their file sizes in the actual repository before tagging.
 
 ### Navigation, validation, and governance
 
